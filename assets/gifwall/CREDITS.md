@@ -70,7 +70,7 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g063 | Hirameki 83 | Hirameki | (collection creator; see link) | ethereum | 2026-11-29 | https://opensea.io/assets/ethereum/0x00ad251096bdFc0D506e44B7915dF9FC42A39C69/85 |
 | g064 | Ap3x | I-GL1TCH3D | (collection creator; see link) | ethereum | 2026-11-29 | https://opensea.io/assets/ethereum/0xe6c371dcf2C9b26144eC1F22aD3C67bb601E07D7/4 |
 | g065 | Fog | Just Failed Fantasy | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1Rg7tKPgJ7Z42rKdHJcjzfXGgEqTaqnepp/10 |
-| g066 | Nothing Gonna Change | Just Failed Fantasy | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1Rg7tKPgJ7Z42rKdHJcjzfXGgEqTaqnepp/84 |
+| g066 | Nothing Gonna Change | Just Failed Fantasy | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1Rg7tKPgJ7Z42rKdHJcjzfXGgEqTaqnepp/84 | (not shown: religious imagery (crucifixion / skeleton on a cross))
 | g067 | One Step From Chaos | Just Failed Fantasy | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1Rg7tKPgJ7Z42rKdHJcjzfXGgEqTaqnepp/97 |
 | g068 | Still Here, Somehow | Just Failed Fantasy | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1Rg7tKPgJ7Z42rKdHJcjzfXGgEqTaqnepp/106 |
 | g069 | Skull | KING HATAN | (collection creator; see link) | tezos | 2026-11-29 | https://objkt.com/tokens/KT1LNgAagYNH8fQQEDYpeEhHxYhVtkV9Qz5z/3 |
@@ -82,7 +82,7 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g075 | NewSkull#020 | NEW SKULL | Ilimity | tezos | 2026-11-29 | https://objkt.com/tokens/KT1BhS31Jzoy2AEUoMGP9uZNHCWpGGzvNUFr/23 |
 | g076 | #8 | NO FIXED IDENTITY | (collection creator; see link) | ethereum | 2026-11-29 | https://opensea.io/assets/ethereum/0x459fBd8788BAdC7C7174130dB2fbCebdfece3EA8/8 |
 | g077 | i lost my seeds | Not | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1HtQeASkUu2JxfqW1PX2FgSvMwYKs4R9pW/42 |
-| g078 | just keep your tez | Not | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1HtQeASkUu2JxfqW1PX2FgSvMwYKs4R9pW/38 |
+| g078 | just keep your tez | Not | failure001.tez | tezos | 2026-11-29 | https://objkt.com/tokens/KT1HtQeASkUu2JxfqW1PX2FgSvMwYKs4R9pW/38 | (not shown: real crypto ticker in the title (tez))
 | g079 | Lost in the Static | Not: L1 | (collection creator; see link) | ethereum | 2026-11-29 | https://opensea.io/assets/ethereum/0x34072C784CCa770A11f5A9df8f8564f5Fc26D33a/1 |
 | g080 | The Broken Signal | NYLVIQUE | (collection creator; see link) | ethereum | 2026-11-29 | https://opensea.io/assets/ethereum/0xf3E8Ca36A231618953826939309f3344677D6C36/50 |
 | g081 | Lies | open objkt | AstralTrash | tezos | 2026-11-29 | https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/39547 | (not shown: profanity in the art text)
@@ -188,7 +188,7 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g181 | GLITCHED SKULLZ #037 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/20 |
 | g182 | GLITCHED SKULLZ #064 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/17 |
 | g183 | GLITCHED SKULLZ #081 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/18 |
-| g184 | meteor burger | akceditions | lineofakc.eth | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0xF4b023c33e3334d691860952EEB8aC2bC0C8b549/4 |
+| g184 | meteor burger | akceditions | lineofakc.eth | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0xF4b023c33e3334d691860952EEB8aC2bC0C8b549/4 | (not shown: brand parody (meteor burger))
 | g185 | 5 O’Clock | Cityscape | (collection creator; see link) | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0x89def8aD628B2c7409c47e66D5621FA505150CC1/2 |
 | g186 | Under Construction | Cityscape | (collection creator; see link) | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0x89def8aD628B2c7409c47e66D5621FA505150CC1/1 |
 | g187 | Not in Control | Digital Art | (collection creator; see link) | ethereum | 2026-12-01 | https://opensea.io/assets/ethereum/0xA43E13187bB90146de59Bd52A11AD3578852C7Fa/2 |
@@ -208,19 +208,19 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g201 | Skulls #3 | Skull | (collection creator; see link) | tezos | 2026-12-01b | https://objkt.com/tokens/KT1QdwNiXSQr19GPjF9vPVcK6UHRMbAHzy6e/2 |
 | g202 | TherapyToaster🔥 | Soul Flare | (collection creator; see link) | ethereum | 2026-12-01b | https://opensea.io/assets/ethereum/0xa18d0487cB5fB57113650878416c6D9c7695ed1a/2 |
 | g203 | GLITCHED SKULLZ #094 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/23 |
-| g204 | burning clown | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/12 |
-| g205 | jester's seed | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/11 |
-| g206 | pie rekt | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/7 |
-| g207 | whale ringmaster | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/14 |
+| g204 | burning clown | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/12 | (not shown: real crypto price bars in the art)
+| g205 | jester's seed | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/11 | (not shown: real crypto price bars in the art)
+| g206 | pie rekt | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/7 | (not shown: real crypto price bars in the art)
+| g207 | whale ringmaster | clown show | anzomez.eth | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/14 | (not shown: real crypto price bars in the art)
 | g208 | Breakfast for some | Glitch | dadaist | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/628 | (not shown: grenade (weapon / war imagery); title is a violent pun)
 | g209 | Dead soldier | Glitch | dadaist | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/656 | (not shown: skeleton soldier with a rifle (death + war/weapon imagery))
-| g210 | Energy for death | Glitch | dadaist | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/421 |
+| g210 | Energy for death | Glitch | dadaist | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/421 | (not shown: real brand (Red Bull energy-drink branding))
 | g211 | Fuck War Make Art | Glitch | dadaist | ethereum | 2026-12-02 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/667 | (not shown: profanity in the title ('Fuck War Make Art'), plus anti-war messaging)
 | g212 | GLITCHED SKULLZ #008 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/31 |
 | g213 | GLITCHED SKULLZ #012 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/30 |
 | g214 | GLITCHED SKULLZ #076 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/29 |
-| g215 | bubble clown | clown show | anzomez.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/10 |
-| g216 | crash accordion | clown show | anzomez.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/5 |
+| g215 | bubble clown | clown show | anzomez.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/10 | (not shown: real crypto price bars in the art)
+| g216 | crash accordion | clown show | anzomez.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x7897c130B5c925A2864b3ef432699F97E09D393B/5 | (not shown: real crypto price bars in the art)
 | g217 | CMP_23_I | CMP | Vesper | tezos | 2026-12-03 | https://objkt.com/tokens/KT1MdXLxgwk4Z5dZR7ogmcZMw93VsMZ9x2YH/30 |
 | g218 | Last cigarette | dadAIst | Dadaist | tezos | 2026-12-03 | https://objkt.com/tokens/KT1NdTWecFXmCnhXRcW7nf9HFNJ4xQJ8p1mx/24 |
 | g219 | ETERNAL ERROR | DEATH IS A GLITCH | pseudonym478.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0x7F67670D5d1f4027ED2E11D4bFfE3017726Eb119/2 |
@@ -231,8 +231,8 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g224 | ⧓⧔ ESCΛPΞ ⧕⧓ | DRK☠ΞVʘ | SoLjinN | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0xCc45E1CB445eFB7Bedfad254C7Eb98E1A04979E3/9 |
 | g225 | ⨂⪧ ΛLIΞN ⪦⨂ | DRK☠ΞVʘ | SoLjinN | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0xCc45E1CB445eFB7Bedfad254C7Eb98E1A04979E3/12 |
 | g226 | Bildrauschen | Flashing Aesthetics | Ecore | tezos | 2026-12-03 | https://objkt.com/tokens/KT1SdSMm4UFKcYHV4JXc8G3xJ9Ubetp6XtJp/1 |
-| g227 | Living / Ending | FLECT | causasui.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0xC6FDf90eAB4C08451F3b09612c80c3892C87682D/14 |
-| g228 | DEGEN S0up  | Genetix | ObliqueHead | tezos | 2026-12-03 | https://objkt.com/tokens/KT1VKVecbQX1PzZfBgXnqm57Fbek64A8jLW1/4 |
+| g227 | Living / Ending | FLECT | causasui.eth | ethereum | 2026-12-03 | https://opensea.io/assets/ethereum/0xC6FDf90eAB4C08451F3b09612c80c3892C87682D/14 | (not shown: religious imagery (LED crucifixion form))
+| g228 | DEGEN S0up  | Genetix | ObliqueHead | tezos | 2026-12-03 | https://objkt.com/tokens/KT1VKVecbQX1PzZfBgXnqm57Fbek64A8jLW1/4 | (not shown: brand parody (Campbell's / Warhol soup can))
 | g229 | Dissection 3.0 | Genetix | ObliqueHead | tezos | 2026-12-03 | https://objkt.com/tokens/KT1VKVecbQX1PzZfBgXnqm57Fbek64A8jLW1/74 |
 | g230 | IMMORTAL | Genetix | ObliqueHead | tezos | 2026-12-03 | https://objkt.com/tokens/KT1VKVecbQX1PzZfBgXnqm57Fbek64A8jLW1/99 |
 | g231 | Moth329 | Genetix | ObliqueHead | tezos | 2026-12-03 | https://objkt.com/tokens/KT1VKVecbQX1PzZfBgXnqm57Fbek64A8jLW1/15 |

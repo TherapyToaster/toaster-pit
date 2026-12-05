@@ -1,4 +1,4 @@
-# Toaster Pit v0.8.8
+# Toaster Pit v0.8.9
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,10 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.8.9 — hide older pieces that fail the stricter rule
+
+Coty asked to hide the older wall pieces that would fail the stricter rule used for the Dec 5 pack, so this game matches the others. Twelve previously shown pieces are now held back (they stay in the local sheets and in CREDITS, marked not shown, so they can come back later): the six clown show works (g204 burning clown, g205 jester's seed, g206 pie rekt, g207 whale ringmaster, g215 bubble clown, g216 crash accordion, all by anzomez.eth) for real crypto price bars in the art; g184 meteor burger (akceditions, by lineofakc.eth) for a brand parody; g210 Energy for death (Glitch, by dadaist) for Red Bull branding; g228 DEGEN S0up (Genetix, by ObliqueHead) for a Campbell's/Warhol brand parody; g078 just keep your tez (Not, by failure001.tez) for a real crypto ticker in the title; g066 Nothing Gonna Change (Just Failed Fantasy, by failure001.tez) for a crucifixion; and g227 Living / Ending (FLECT, by causasui.eth) for an LED crucifixion form. Their collections drop out of MENU → WALL ART CREDITS when they have no remaining shown pieces (clown show is no longer listed). In rotation: 264 of 297 (33 held back).
 
 ## v0.8.8 — 47 more wall pieces (Dec 5 pack)
 
@@ -52,7 +56,7 @@ Coty asked for his NFT GIFs on the Toaster Pit walls and said he has every artis
 - **Rotation:** the first hang puts Coty's own art in the two centre frames plus two more. One frame swaps every 24 s and the whole wall rehangs every deadline, so the full rotation cycles through over a session or two.
 - **Q low quality:** frames hold their first frame and stop the timed swaps (they still rehang per deadline).
 - **Credits:** hover a frame (desktop) for a tooltip, or tap it for a credit card (title, collection, artist). Long-press on a phone opens the info card. MENU → WALL ART CREDITS lists every collection with its artists. The full per-piece list with links is in `assets/gifwall/CREDITS.md` and `CREDITS.csv`. Coty's GLITCHED SKULLZ and Mr. Toasty's Skullz are credited to Coty Lake. Tezos artist names come from objkt.com. Where the artist name isn't published in the data we have (Ethereum, Base and Solana pieces), the piece is credited to its collection.
-- **Held back:** 21 of 297 are not shown (see `HIDE` in `tools/make_gifwall_data.py`): g073 and g081 (profanity in the art), g098 (drug and crude text), g049 and g050 (sexual titles), g173 (blood / knife-to-chest), g194 (adult-content age-gate text), g196 (nude figure), g208 (grenade / war imagery), g209 (skeleton soldier with a rifle), g211 (profanity in the title, plus anti-war messaging), g232 (profanity in the title), g248 (politics/war imagery), and eight from the Dec 5 pack under the stricter pack rule (g256 religious imagery, g260 Tesla brand, g262 funerary angel, g270 real crypto tickers, g271 political/censorship theme, g280 Jesus figure, g282 Tezos ticker/logo in the title, g295 war imagery). Remove an id from `HIDE` to show it.
+- **Held back:** 33 of 297 are not shown (see `HIDE` in `tools/make_gifwall_data.py`): g073 and g081 (profanity in the art), g098 (drug and crude text), g049 and g050 (sexual titles), g173 (blood / knife-to-chest), g194 (adult-content age-gate text), g196 (nude figure), g208 (grenade / war imagery), g209 (skeleton soldier with a rifle), g211 (profanity in the title, plus anti-war messaging), g232 (profanity in the title), g248 (politics/war imagery), eight from the Dec 5 pack (g256 religious imagery, g260 Tesla brand, g262 funerary angel, g270 real crypto tickers, g271 political/censorship theme, g280 Jesus figure, g282 Tezos ticker/logo in the title, g295 war imagery), and twelve older pieces hidden in v0.8.9 to match the other games (g204/g205/g206/g207/g215/g216 clown show price bars, g184 meteor burger, g210 Red Bull, g228 DEGEN S0up, g078 tez in the title, g066 crucifixion, g227 LED crucifixion). Remove an id from `HIDE` to show it.
 - **Tests:** `tests/v08_check.py` (20 checks, served over http).
 
 ## v0.7.0 — tap the machine
