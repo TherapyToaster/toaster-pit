@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, and Dec 5 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, and Dec 6 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -302,3 +302,6 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g295 | Hopscotch of Hope | The Happy Valley | VYDRØ | tezos | 2026-12-05 | https://objkt.com/tokens/KT1VHoxXoYX9LYEKe1AjPHaRq3zPZ4cZd6my/10962 | (not shown: politics / war imagery (child running hopscotch through a war-ruined city))
 | g296 | HOT ANON TRASH | TRASHART by INA VARE | Ina Vare | tezos | 2026-12-05 | https://objkt.com/tokens/KT1H9xqVUYVXqzm6PNMzSTUmu9BGYRyQjqyi/4 |
 | g297 | Human Emotions | Where are we? | (collection creator; see link) | ethereum | 2026-12-05 | https://opensea.io/assets/ethereum/0x98359F3b1659c56C2e8e1857A302BCAbF9aAc24D/2 |
+| g298 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Code art | (collection creator; see link) | ethereum | 2026-12-06 | https://opensea.io/assets/ethereum/0xe2Fe3818C305DFc2d2B9b4646BeE95c050B0baF3/41 |
+| g299 | Performance | Quantum Vortex | SoLjinN | tezos | 2026-12-06 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/2 |
+| g300 | R O C K E T M A N_E1 | ROCKET MAN | (collection creator; see link) | base | 2026-12-06 | https://opensea.io/assets/base/0x958F63304570Bc6e2DC63ff254e5a2E6aaC6B034/1 |
