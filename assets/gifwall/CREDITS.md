@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, and Dec 6 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, and Dec 7 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -305,3 +305,26 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g298 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Code art | (collection creator; see link) | ethereum | 2026-12-06 | https://opensea.io/assets/ethereum/0xe2Fe3818C305DFc2d2B9b4646BeE95c050B0baF3/41 |
 | g299 | Performance | Quantum Vortex | SoLjinN | tezos | 2026-12-06 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/2 |
 | g300 | R O C K E T M A N_E1 | ROCKET MAN | (collection creator; see link) | base | 2026-12-06 | https://opensea.io/assets/base/0x958F63304570Bc6e2DC63ff254e5a2E6aaC6B034/1 |
+| g301 | GLITCHED SKULLZ #014 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/59 |
+| g302 | Eclipse, Interrupted | AFTER THE GATHERING | (collection creator; see link) | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0xa1E119A64f1b7Cd7e0fb3532BC0f27234a638633/6 |
+| g303 | Stepping through the Keyhole | B̶L̶A̶C̶K̶ ØɄ₮ | killstrike.eth | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0xDe9c32a8EC6f26F18cA1E8F3903325318c96eEEe/4 |
+| g304 | d̶i̷a̶m̷o̶n̷d̷ | b̶r̷o̶k̷e̶n̷ t̶h̷i̶n̷g̶s̷ | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1Gx2uvHmpT4Gz7YJkPdfaEmwoeQyDe9RAw/39 |
+| g305 | h̶o̷u̶r̷g̷l̶a̷s̷s̷ | b̶r̷o̶k̷e̶n̷ t̶h̷i̶n̷g̶s̷ | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1Gx2uvHmpT4Gz7YJkPdfaEmwoeQyDe9RAw/38 |
+| g306 | n̶u̷c̶l̷e̷a̷r̷ | b̶r̷o̶k̷e̶n̷ t̶h̷i̶n̷g̶s̷ | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1Gx2uvHmpT4Gz7YJkPdfaEmwoeQyDe9RAw/49 | (not shown: war / apocalypse-adjacent imagery (radiation trefoil on cooling towers; title 'nuclear'))
+| g307 | r̶o̷s̶e̷ | b̶r̷o̶k̷e̶n̷ t̶h̷i̶n̷g̶s̷ | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1Gx2uvHmpT4Gz7YJkPdfaEmwoeQyDe9RAw/37 |
+| g308 | s̶a̷t̶u̷r̶n̷ | b̶r̷o̶k̷e̶n̷ t̶h̷i̶n̷g̶s̷ | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1Gx2uvHmpT4Gz7YJkPdfaEmwoeQyDe9RAw/2 |
+| g309 | Believers | Community | itsnaastaaraan.eth | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0xcF8d98B911074a420797b3a2bD82C94E793e0E40/15 | (not shown: religious title ('Believers'); NFT Puller default hold)
+| g310 | Falling Apart | Depth of the soul | arlekin-julia.eth | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0x3a6d839A574d12091cbDcE0688c6a507A746ebC5/48 |
+| g311 | ▽▲ DΞSCΞNT ▲▽ | DRK☠ΞVʘ | (collection creator; see link) | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0xCc45E1CB445eFB7Bedfad254C7Eb98E1A04979E3/11 | (not shown: religious imagery (winged skeletal angel with a staff above a worshipping crowd))
+| g312 | Two reflections. One consciousness. An endless universe between them. | Emotive Code | Edward J | tezos | 2026-12-07 | https://objkt.com/tokens/KT19nz5iGFbPLFNUvukUDJ2Tf7EdfYbtgfzH/6 |
+| g313 | amphetamine morning | fake foil | Custom Horror | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0x72738EBA0B40ECd7Cdaf90AeD8A97E9178F747C0/17 | (not shown: drug reference (title 'amphetamine morning', cannabis leaves and a joint in the art))
+| g314 | Apocalypse  | Fragmented Realities | Bubblez | tezos | 2026-12-07 | https://objkt.com/tokens/KT19867CDMZWLcDzKXvR8o55fANXHuSD78B1/15 | (not shown: apocalypse title ('Apocalypse'))
+| g315 | Cigarette 🚬 | Fragmented Realities | Bubblez | tezos | 2026-12-07 | https://objkt.com/tokens/KT19867CDMZWLcDzKXvR8o55fANXHuSD78B1/12 | (not shown: smoking (burning cigarettes and smoke; cigarette in the title))
+| g316 | Phobic mind  | Fragmented Realities | Bubblez | tezos | 2026-12-07 | https://objkt.com/tokens/KT19867CDMZWLcDzKXvR8o55fANXHuSD78B1/13 | (not shown: smoking imagery (a large lit cigarette across every frame))
+| g317 | Cyber Armageddon | Glitch | (collection creator; see link) | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/715 | (not shown: apocalypse title ('Cyber Armageddon') and real brand (recognizable Tesla Cybertruck burning in every frame))
+| g318 | ☆💀f̶a̶m̶i̶l̶i̶a̶r̶□t̶h̶e̶m̶e̶🌹☆ | open objkt | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/39220 |
+| g319 | MINTKING | OUT OF SYSTEM | killstrike.eth | ethereum | 2026-12-07 | https://opensea.io/assets/ethereum/0xECc4FB60ec2629C0960692292F9d52D7c4B591A4/28 |
+| g320 | C¥฿ΞR LISA | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/68 |
+| g321 | NEURAL OFFSET | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/61 |
+| g322 | 𝚂𝚒𝚐𝚗𝚊𝚕 𝙻𝚘𝚜𝚝 | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/84 | (not shown: war imagery (fighter jet, rifle-scope crosshair, explosion))
+| g323 | 🌈_SPECTRUM_04:20_⚡️ | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/72 | (not shown: drugs / smoking (a lit joint in the frames; title 04:20))
