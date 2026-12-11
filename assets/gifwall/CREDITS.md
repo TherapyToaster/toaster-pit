@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, and Dec 7 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, and Dec 11 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -328,3 +328,59 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g321 | NEURAL OFFSET | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/61 |
 | g322 | 𝚂𝚒𝚐𝚗𝚊𝚕 𝙻𝚘𝚜𝚝 | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/84 | (not shown: war imagery (fighter jet, rifle-scope crosshair, explosion))
 | g323 | 🌈_SPECTRUM_04:20_⚡️ | Quantum Vortex | SoLjinN | tezos | 2026-12-07 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/72 | (not shown: drugs / smoking (a lit joint in the frames; title 04:20))
+| g324 | GLITCHED SKULLZ #035 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/85 |
+| g325 | GLITCHED SKULLZ #039 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/78 |
+| g326 | GLITCHED SKULLZ #043 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/83 |
+| g327 | GLITCHED SKULLZ #080 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x52FbF5557Eac66639CDf8cae243869A0a97a0601/87 |
+| g328 | BLACKOUT | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/10 |
+| g329 | BLOOD IRON | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/6 |
+| g330 | CHROME GHOST | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/2 |
+| g331 | CROWN OF STATIC | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/5 |
+| g332 | DEAD CHANNEL ANGEL | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/4 | (not shown: religious imagery (winged angel with halo; DEAD CHANNEL ANGEL))
+| g333 | FOOL'S STATIC | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/3 |
+| g334 | GLASS WAKE | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/9 |
+| g335 | HALF ALIVE | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/8 |
+| g336 | PUNK ROT | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | tezos | 2026-12-11 | https://objkt.com/tokens/KT1T3ApXy9Vjp9tYi1yfobgHDouXG6A73xL4/7 |
+| g337 | HS_S // Residual Soul | A Glitch in Salvation (HS) | frankiehigh.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x612cd7D61D7a4f46bb9977C64D0Aa8F21F179b10/7 | (not shown: real brand slogan in the art (Nike 'Just do it'); title references salvation/soul)
+| g338 | GOING NOWHERE! | A Head Full of Things | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xccB96259760f2B5bBC7d760794f71C2805f181e4/61 | (not shown: rude gesture (middle finger); pack content_flag)
+| g339 | Bombadil - Signature | Artist Signature Collection | Tezos Art Collective, Bombadil | tezos | 2026-12-11 | https://objkt.com/tokens/KT1Hv1iWjuZdbuEAAiRFDtksQPbmRiTRpUJZ/16 |
+| g340 | "Feeding the Living" | Banana Monke | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x81C97B70cf2B641a1Ba8cba957D53940092BCa11/40 | (not shown: sexual innuendo; pack content_flag)
+| g341 | ODD | Chaotic World | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x29D2ff77366fb4969bEC5Cc4688ab2Ac0DDA8175/3 |
+| g342 | Retro gamer | commodore opera... | Armilk88, Bombadil | tezos | 2026-12-11 | https://objkt.com/tokens/KT1S5p9NJbwvXfXmFzyahYM2DvSzxpKarVn9/7 | (not shown: real brands/characters (Pac-Man and Galaxian-style game sprites))
+| g343 | belshazzar's last trade | Dies Irae | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/6 | (not shown: religious (biblical) title ('belshazzar') in a Dies Irae painting parody; pack content_flag)
+| g344 | don't trust, verify | Dies Irae | anzomez.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/2 | (not shown: religious / Dies Irae imagery; real crypto slogan; pack content_flag)
+| g345 | the anatomy lesson of dr. rug | Dies Irae | anzomez.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/7 | (not shown: religious / Dies Irae imagery; crypto-scam theme; pack content_flag)
+| g346 | the denial of the bagholder | Dies Irae | anzomez.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/4 | (not shown: religious / Dies Irae imagery; pack content_flag)
+| g347 | the raising of a dead coin | Dies Irae | anzomez.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/3 | (not shown: religious (biblical) title ('the raising of a dead coin'); pack content_flag)
+| g348 | the tablets of the ledger | Dies Irae | anzomez.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/1 | (not shown: religious (biblical tablets) imagery and title; pack content_flag)
+| g349 | Cosmic Reaper | Dream World ✨ | Sachin | tezos | 2026-12-11 | https://objkt.com/tokens/KT1J287KDjGsqnjmRvocBWc7kvKVtF39Yruf/77 | (not shown: hell / Satan imagery (horned devil figure); pack content_flag)
+| g350 | Naughty little devil ... | Empty souls all  1/1 | emptysoulprime | tezos | 2026-12-11 | https://objkt.com/tokens/KT1JYRWQnFFKXsqYy2LYNdUQDmigCTU9qQdC/15 | (not shown: nudity / devil imagery (horned devil); pack content_flag)
+| g351 | The Throne Was Already Rotting | ERROR 404 | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x1F06dC72F4a8106b6838d5D076E2Fd0b7bA37c54/13 | (not shown: religious imagery (cross and crown motifs))
+| g352 | g4t3 | g4t3 | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xd7A74901728212522bD968d0Cab214a5f6245Fcd/1 |
+| g353 | Baby | Glitch | dadaist | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/703 | (not shown: sexual content (sheer top / partial nudity))
+| g354 | Portal to Hell | Glitch | dadaist | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/708 | (not shown: hell imagery and title ('Portal to Hell'); pack content_flag)
+| g355 | Memento Mori | Glitch it | resetnft.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x01397eEE471468A9cDD41Ea2830082dA0Ba88F2f/9 |
+| g356 | x4n4x | gordon ramsay's rucksack | txc0ld.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x776846b80841c289A2C90d7c883569e28F249cCF/3 | (not shown: drugs (title and art reference Xanax pills); pack content_flag)
+| g357 | Insert coin | Intranet | roccano | tezos | 2026-12-11 | https://objkt.com/tokens/KT1KoXChqEhdHcys9VC4oFV4AXVAX1ZDMWrT/679 | (not shown: real brand (Coca-Cola-style red soda cans))
+| g358 | Play to earn | Intranet | roccano | tezos | 2026-12-11 | https://objkt.com/tokens/KT1KoXChqEhdHcys9VC4oFV4AXVAX1ZDMWrT/652 |
+| g359 | Rush hour | Intranet | roccano | tezos | 2026-12-11 | https://objkt.com/tokens/KT1KoXChqEhdHcys9VC4oFV4AXVAX1ZDMWrT/685 |
+| g360 | Sick combo | Intranet | roccano | tezos | 2026-12-11 | https://objkt.com/tokens/KT1KoXChqEhdHcys9VC4oFV4AXVAX1ZDMWrT/682 | (not shown: real brand (Coca-Cola billboard/can in the art))
+| g361 | leavemealone | Just Failed Fantasy | failure001.tez | tezos | 2026-12-11 | https://objkt.com/tokens/KT1Rg7tKPgJ7Z42rKdHJcjzfXGgEqTaqnepp/107 |
+| g362 | Red Candle Moon | Not | failure001.tez | tezos | 2026-12-11 | https://objkt.com/tokens/KT1HtQeASkUu2JxfqW1PX2FgSvMwYKs4R9pW/44 |
+| g363 | BECOMING NOBODY | open objkt | YJ | tezos | 2026-12-11 | https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/51985 |
+| g364 | Netherworld | open objkt | Bulografik | tezos | 2026-12-11 | https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/48733 | (not shown: hell-like imagery and title ('Netherworld' with hellfire background))
+| g365 | THE FIRST EMERGENCE | open objkt | YJ | tezos | 2026-12-11 | https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/51630 |
+| g366 | Frenetic Impulse | Pure AI Madness | XYZ_Madness | tezos | 2026-12-11 | https://objkt.com/tokens/KT1LyQ2u6BaCnjsGBDe5BMu9tQLah41rLJBT/194 |
+| g367 | Alphanumeric Blues. | Raw Feelings of Glitch. | grims.eth | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x050CbBDCda60f2aE53f575F516423088FEa46749/28 |
+| g368 | Ancient Lighthouse | SPECTRUM | Bombadil | tezos | 2026-12-11 | https://objkt.com/tokens/KT1TXcPFdWmZcYzMoECYfZrGXixk1bKg1GDx/55 |
+| g369 | Retrospectiva | SPECTRUM | Bombadil | tezos | 2026-12-11 | https://objkt.com/tokens/KT1TXcPFdWmZcYzMoECYfZrGXixk1bKg1GDx/164 | (not shown: smoking (the skeleton holds a smoking pipe / cigarette))
+| g370 | Sadness | SPECTRUM | Bombadil | tezos | 2026-12-11 | https://objkt.com/tokens/KT1TXcPFdWmZcYzMoECYfZrGXixk1bKg1GDx/91 |
+| g371 | P02 / 002 | Still Life, Inc. | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x19C67aed56F969211C41C939D4d080b45080cD06/6 | (not shown: real brand (McDonald's-style fry carton) and alcohol (wine glass))
+| g372 | Vitraya Ramunong | Tezos Free Friday | failure001.tez | tezos | 2026-12-11 | https://objkt.com/tokens/KT1V9hfuqEDTYSRVm9FD1DD8nTZFQpmuqyu7/7 |
+| g373 | The Crown of Oblivion | The Anatomy of Silence #2 | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x6fAbed3992e39229E61E4b9c896dE6E8acB91715/20 | (not shown: religious imagery (saint-like robed figure with a radiant crown))
+| g374 | The Last Move | The Happy Valley | VYDRØ | tezos | 2026-12-11 | https://objkt.com/tokens/KT1VHoxXoYX9LYEKe1AjPHaRq3zPZ4cZd6my/11010 | (not shown: real brands (Coca-Cola can, bank-card logos))
+| g375 | The Long Way Home | The Quite Rituals | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x0E9f6fC9825e668D139aE90aCEAB86b29c5f96e7/10 |
+| g376 | tr0ubl3 | tr0ubl3 | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xd99713D2cDBf7A843E916B4Faf6dE7758070a79C/1 | (not shown: weapon imagery (gorilla holding a rifle))
+| g377 | now mommy is always smiling | Vitamin | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x9DF501177e66547182c9cf3d7F998A318980c36C/1 | (not shown: drug reference (pharmaceutical 'Drug Facts' label art); pack content_flag)
+| g378 | Victory Belongs to Those Who Believe | XXX | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xf7563E176b6117FAaC924c52E3bA554A2878D1Fd/9 | (not shown: war and religious imagery (crosses, battlefield); pack content_flag)
+| g379 | w4rri0r | z0mbi3 | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x67DE2C646FA4b38307eb5114B829de2D4dA5Eb29/3 |
