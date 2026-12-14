@@ -1567,7 +1567,7 @@ class RoundedBoxGeometry extends BoxGeometry {
 // Palette is the shared Mr. Toasty universe set, all on black.
 var PIT = PIT || {};
 
-PIT.VERSION = "0.9.5";
+PIT.VERSION = "0.9.6";
 
 PIT.PAL = {
   black:    "#000000",
@@ -8909,9 +8909,15 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
         ["mute", "SOUND: " + (mu ? "OFF" : "ON"), mu ? "magenta" : "gold"], ["help", "HOW TO PLAY", "cyan"], ["credits", "WALL ART CREDITS", "cyan"]];
       if (PIT.game && PIT.game.state) rows.push(["restart", "RESTART RUN", "burn"]);
       rows.push(["close", "CLOSE", "gold"]);
-      B = modalBox(40 + rows.length * (BAR_BTN + 8) + 16);
+      // short screens (phone landscape) with the 7-row in-game menu: shrink row height/gap so CLOSE stays on screen
+      var mBtn = BAR_BTN, mGap = 8, availH = H - L.top - 12;
+      if (40 + rows.length * (mBtn + mGap) + 16 > availH) {
+        mGap = 4;
+        mBtn = Math.max(36, Math.min(BAR_BTN, Math.floor((availH - 56) / rows.length) - mGap));
+      }
+      B = modalBox(40 + rows.length * (mBtn + mGap) + 16);
       PIT.drawRgbText(ctx, "MENU", B.x + 16, B.y + 12, 2, PIT.PAL.cyan, 1);
-      for (i = 0; i < rows.length; i++) btn(rows[i][0], B.x + 16, B.y + 36 + i * (BAR_BTN + 8), B.w - 32, BAR_BTN, rows[i][1], rows[i][2]);
+      for (i = 0; i < rows.length; i++) btn(rows[i][0], B.x + 16, B.y + 36 + i * (mBtn + mGap), B.w - 32, mBtn, rows[i][1], rows[i][2]);
     } else if (m.kind === "credits") {
       var cw2 = Math.min(W - L.padL - L.padR, 460);
       B = modalBox(H);

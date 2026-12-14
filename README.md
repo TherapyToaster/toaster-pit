@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.5
+# Toaster Pit v0.9.6
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,10 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.6 — landscape menu fix
+
+One small polish fix from the v0.9.5 polish pass. On a phone held sideways (844x390), the in-game menu has seven rows including RESTART RUN, and CLOSE was pushed below the bottom edge so it could not be tapped. The menu now shrinks its row height and gap only when it would not fit, so every row, including CLOSE, stays on screen. Nothing was deleted: /v0.9.3/, /v0.9.4/ and /v0.9.5/ stay alongside /v0.9.6/.
 
 ## v0.9.5 — polish pass
 
