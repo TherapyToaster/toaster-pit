@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, and Dec 11 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, and Dec 14 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -384,3 +384,20 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g377 | now mommy is always smiling | Vitamin | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x9DF501177e66547182c9cf3d7F998A318980c36C/1 | (not shown: drug reference (pharmaceutical 'Drug Facts' label art); pack content_flag)
 | g378 | Victory Belongs to Those Who Believe | XXX | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0xf7563E176b6117FAaC924c52E3bA554A2878D1Fd/9 | (not shown: war and religious imagery (crosses, battlefield); pack content_flag)
 | g379 | w4rri0r | z0mbi3 | (collection creator; see link) | ethereum | 2026-12-11 | https://opensea.io/assets/ethereum/0x67DE2C646FA4b38307eb5114B829de2D4dA5Eb29/3 |
+| g380 | Cyan Crown 02 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/11 |
+| g381 | Cyan Crown 03 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/16 |
+| g382 | Infrared Mohawk 03 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/17 |
+| g383 | Lagoon Half-Life 02 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/12 |
+| g384 | Poison Pyrite 01 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/10 |
+| g385 | Poison Pyrite 02 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/18 |
+| g386 | Violet Dead Angel 03 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/14 | (not shown: religious imagery (winged skull with an 'Angel' title; same call as g332 DEAD CHANNEL ANGEL))
+| g387 | Violet Dead Angel 04 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ĐΣΛĐ 𝕊𝕚𝕘𝕟𝕒𝕝ˢᵏᵘˡˡᶻ | Coty Lake | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x365EdC38B239435c083FdfB0a92a8Eb887217dbC/15 | (not shown: religious imagery (winged skull with an 'Angel' title; same call as g332 DEAD CHANNEL ANGEL))
+| g388 | Synthesis | Afterimage | arlekin-julia.eth | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x137FbE2415584e46B208D14fBfF786146d6b6Ef9/1 |
+| g389 | saint jerome and the cold wallet | Dies Irae | anzomez.eth | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/9 | (not shown: religious (saint / Dies Irae painting parody) and crypto wording ('cold wallet'); pack content_flag, Coty: leave out)
+| g390 | Thread by thread | For you | Arctic | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0xd9D4Ba134faDFb9A98b0196E72bb1701D8e8ED56/8 |
+| g391 | GRIFTELATO | GRIFTELATO | killstrike.eth | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x90d58Fbd91136fb23724adc7C9aCd051a7e57fC7/37 |
+| g392 | Overactive Imagination | Kavimaz's Art | Kavimaz | tezos | 2026-12-14 | https://objkt.com/tokens/KT1BKgCqCDzKGVKiR5JFwBXZKsGG84vd8Gnw/24 |
+| g393 | Data Replacement Bliss | Kavimaz's Editions | Kavimaz | base | 2026-12-14 | https://opensea.io/assets/base/0x31D785074a1117c4f2b73A254390b4626BD49C84/6 |
+| g394 | Surreal Milkshake #2 | Kavimaz's Editions | Kavimaz | base | 2026-12-14 | https://opensea.io/assets/base/0x31D785074a1117c4f2b73A254390b4626BD49C84/4 | (not shown: drug and alcohol imagery (floating pills, psychedelic mushrooms, champagne bottle); pack content_flag, Coty: leave out)
+| g395 | KyOne #762. Back to the Front | Kylo's One Piece | Kylodzi | tezos | 2026-12-14 | https://objkt.com/tokens/KT1QZEjppCPvWq5VpZTkbaYCcyAj34dxgmtu/783 | (not shown: weapons (rifle cartridges and a mortar shell in a school backpack); pack content_flag, Coty: leave out)
+| g396 | The last recital - Skull of Luci | 🅃🄷🄴 🄻🄰🅂🅃 🅁🄴🄲🄸🅃🄰🄻 | Arctic | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x7d54FB87d694ae7376497cf67D04CdA572Ed8061/34 | (not shown: occult title (Lucifer) and a nude figure; pack content_flag, Coty: leave out)
