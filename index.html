@@ -1567,7 +1567,7 @@ class RoundedBoxGeometry extends BoxGeometry {
 // Palette is the shared Mr. Toasty universe set, all on black.
 var PIT = PIT || {};
 
-PIT.VERSION = "0.9.7";
+PIT.VERSION = "0.9.8";
 
 PIT.PAL = {
   black:    "#000000",
@@ -8638,9 +8638,38 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
         icon = Math.max(16, Math.min(28, pitchX - 8)); gap = pitchX - icon;
       }
       var rowH = rowsN === 2 ? 44 : icon + 12;
+      var sideGrid = false;
       var cw = perRow * pitchX + (rowsN === 2 ? 8 : 12);
       var cx = (W - cw) >> 1, cy = L.narrow ? bottom + 8 : L.top;
       if (!L.narrow && cx < W * 0.3) cy = bottom + 8;
+      // v0.9.8: short wide screens (phone sideways): the centred strip sits on top of the wall frames' tap areas.
+      // If it would touch a frame, move the charms into a 44 px grid in the free right margin instead.
+      if (!L.narrow && H < 500 && rowsN === 1 && PIT.Interact && PIT.Interact.rects) {
+        var frs = [], moved = false;
+        try { frs = PIT.Interact.rects().filter(function (q) { return q.id.indexOf("ia:nft:") === 0; }); } catch (e3) { frs = []; }
+        var sx0 = cx, sy0 = cy, sx1 = cx + cw, sy1 = cy + icon + 12;
+        frs.forEach(function (f) { if (f.x < sx1 && f.x + f.w > sx0 && f.y < sy1 && f.y + f.h > sy0) moved = true; });
+        if (moved && frs.length) {
+          var frRight = 0;
+          frs.forEach(function (f) { frRight = Math.max(frRight, f.x + f.w); });
+          var gx0 = Math.ceil(frRight) + 6, gx1 = W - L.padR - 4, cols = Math.floor((gx1 - gx0) / 44);
+          if (cols >= 1) {
+            cols = Math.min(cols, owned.length);
+            var rowsG = Math.ceil(owned.length / cols), gw = cols * 44 + 12, gh = rowsG * 44 + 12;
+            var gxp = gx1 - gw, gyp = Math.max(L.top, Math.min(sy0, L.barY - 8 - gh));
+            panel(gxp, gyp, gw, gh, "rgba(0,0,0,0.75)", PIT.PAL.cyan);
+            owned.forEach(function (id, i) {
+              var c = i % cols, r = Math.floor(i / cols);
+              var inRow = Math.min(cols, owned.length - r * cols);
+              var rx = gxp + 6 + (cols - inRow) * 22;
+              var hx = rx + c * 44, hy = gyp + 6 + r * 44;
+              drawCharmIcon(id, hx + 6, hy + 6, 32);
+              btn("charm:" + id, hx, hy, 44, 44, "", "cyan");
+            });
+            sideGrid = true;
+          }
+        }
+      }
       if (rowsN === 2) {
         // short phones (e.g. 360x640): keep the two rows above the machine's TV tap area; rows may get shorter than 44 px but never below 32
         try {
@@ -8652,6 +8681,7 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
         } catch (e2) {}
         if (icon > rowH - 4) icon = Math.max(16, rowH - 4);
       }
+      if (!sideGrid) {
       panel(cx, cy, cw, rowsN === 2 ? rowsN * rowH + 4 : icon + 12, "rgba(0,0,0,0.75)", PIT.PAL.cyan);
       owned.forEach(function (id, i) {
         var r = Math.floor(i / perRow), c = i % perRow;
@@ -8667,6 +8697,7 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
         drawCharmIcon(id, ix, iy, icon);
         btn("charm:" + id, ix + icon / 2 - hitS / 2, iy + icon / 2 - hitS / 2, hitS, hitS, "", "cyan");
       });
+      }
     }
     // Reel cells + lever as tap targets (tap = pull lever, tap / long-press cell = symbol info)
     if (!modal && PIT.Scene && PIT.Scene.screenRects && !(PIT.Scene.isSpinning && PIT.Scene.isSpinning())) {
