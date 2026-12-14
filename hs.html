@@ -1567,7 +1567,7 @@ class RoundedBoxGeometry extends BoxGeometry {
 // Palette is the shared Mr. Toasty universe set, all on black.
 var PIT = PIT || {};
 
-PIT.VERSION = "0.9.4";
+PIT.VERSION = "0.9.5";
 
 PIT.PAL = {
   black:    "#000000",
@@ -8625,6 +8625,10 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
     var owned = Object.keys(state.charms);
     if (owned.length) {
       var icon = 32, gap = 12, hitS = 44;
+      if (owned.length * (icon + gap) + 12 > W - 8) { // many charms on a narrow screen: tighten the strip so every icon stays on-screen and tappable
+        var pitch = Math.floor((W - 20) / owned.length);
+        icon = Math.max(16, Math.min(32, pitch - 2)); gap = Math.max(0, pitch - icon); hitS = Math.min(44, pitch);
+      }
       var cw = owned.length * (icon + gap) + 12;
       var cx = (W - cw) >> 1, cy = L.narrow ? bottom + 8 : L.top;
       if (!L.narrow && cx < W * 0.3) cy = bottom + 8;
@@ -8758,7 +8762,9 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
     panel(x, y, boxW, boxH, "rgba(0,0,0,0.9)", PIT.PAL.cyan);
     var hs = boxW < 400 ? 2 : Math.max(2, Math.min(3, s));
     PIT.drawRgbText(ctx, "VENDING FRIDGE", x + 14, y + 10, hs, PIT.PAL.cyan, 1);
-    PIT.drawText(ctx, "LOOSE " + state.loose + "  BANK " + state.banked + "  DEBT " + state.debt, x + 14, y + 16 + 7 * hs, 2, PIT.PAL.gold);
+    var shopStat = "LOOSE " + state.loose + "  BANK " + state.banked + "  DEBT " + state.debt;
+    var shopStatSc = PIT.textWidth(shopStat, 2) <= boxW - 28 ? 2 : 1; // late-game 6-7 digit numbers: shrink instead of clipping at the panel edge
+    PIT.drawText(ctx, shopStat, x + 14, y + 16 + 7 * hs + (shopStatSc === 1 ? 4 : 0), shopStatSc, PIT.PAL.gold);
     var hint = isTouch ? "TAP A CHARM TO INSPECT AND BUY" : "CLICK A CHARM (OR 1-4) TO INSPECT AND BUY";
     PIT.drawText(ctx, hint, x + 14, y + 26 + 7 * hs + 14, PIT.textWidth(hint, 2) <= boxW - 28 ? 2 : 1, PIT.PAL.bone);
     var offers = state.shopOffers || [];

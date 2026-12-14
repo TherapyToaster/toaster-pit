@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.4
+# Toaster Pit v0.9.5
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,15 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.5 — polish pass
+
+Coty asked for a polish pass (Dec 14). Played the full flow on a phone viewport (title, menus, tools, info cards, shop, charms, deadline, PAID, a late deadline 11 with six-digit numbers, BURNT, retry, menu restart) plus a node fuzz of the rules (1,800 random runs: no NaN, no negatives, no softlocks). Two small fixes, no new features:
+
+- The vending fridge header (`LOOSE / BANK / DEBT`) ran off the right edge of the panel on phones once the numbers reached six or seven digits (late deadlines). It now drops to the small text size only when it would not fit.
+- With nine or more charms owned on a phone, the charm strip ran off both screen edges and the outer icons could not be tapped. The strip now tightens its icon size and spacing only when it would overflow, so every charm stays on-screen and tappable.
+
+Nothing was deleted: /v0.9.3/ and /v0.9.4/ stay alongside /v0.9.5/.
 
 ## v0.9.4 — show both Violet Dead Angels
 
