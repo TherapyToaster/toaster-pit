@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.6
+# Toaster Pit v0.9.7
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,15 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.7 — bigger phone tap targets
+
+Coty approved (quoted): "Make the Toaster Pit phone tap targets bigger" and "Keep all the Toaster Pit wall art titles as they are". No wall art titles were changed.
+
+- Charm strip with many charms on a narrow phone: it now wraps into two rows (8 + the rest) when one row would squeeze the taps under 44 px. Each charm gets a tap slot about 44 px wide (47x44 at 390x844, 44x32 at 360x640). On short phones such as 360x640 the rows shorten (never below 32 px) so the strip stays above the machine's TV tap area.
+- In-game menu on a phone held sideways (844x390): the seven rows are laid out in two columns of 48 px tall buttons, so CLOSE and every other row stay on screen and are full size.
+
+Nothing was deleted: /v0.9.3/ through /v0.9.6/ stay alongside /v0.9.7/.
 
 ## v0.9.6 — landscape menu fix
 

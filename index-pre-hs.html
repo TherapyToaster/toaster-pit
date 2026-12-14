@@ -1566,7 +1566,7 @@ class RoundedBoxGeometry extends BoxGeometry {
 // Palette is the shared Mr. Toasty universe set, all on black.
 var PIT = PIT || {};
 
-PIT.VERSION = "0.9.6";
+PIT.VERSION = "0.9.7";
 
 PIT.PAL = {
   black:    "#000000",
@@ -8627,11 +8627,40 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
         var pitch = Math.floor((W - 20) / owned.length);
         icon = Math.max(16, Math.min(32, pitch - 2)); gap = Math.max(0, pitch - icon); hitS = Math.min(44, pitch);
       }
-      var cw = owned.length * (icon + gap) + 12;
+      // v0.9.7: narrow screens where one row would squeeze charm taps under 44 px: wrap into two rows (8 + rest)
+      // so each charm gets a ~44 px wide tap slot; the slot is as tall as its row (icons may be smaller than the slot).
+      var perRow = owned.length, rowsN = 1, pitchX = icon + gap;
+      if (L.narrow && owned.length > 8 && Math.floor((W - 20) / owned.length) < 44) {
+        rowsN = 2; perRow = Math.ceil(owned.length / 2);
+        pitchX = Math.min(48, Math.floor((W - 8) / perRow)); // use nearly the full width so 8 slots reach 44 px even at 360 px
+        icon = Math.max(16, Math.min(28, pitchX - 8)); gap = pitchX - icon;
+      }
+      var rowH = rowsN === 2 ? 44 : icon + 12;
+      var cw = perRow * pitchX + (rowsN === 2 ? 8 : 12);
       var cx = (W - cw) >> 1, cy = L.narrow ? bottom + 8 : L.top;
       if (!L.narrow && cx < W * 0.3) cy = bottom + 8;
-      panel(cx, cy, cw, icon + 12, "rgba(0,0,0,0.75)", PIT.PAL.cyan);
+      if (rowsN === 2) {
+        // short phones (e.g. 360x640): keep the two rows above the machine's TV tap area; rows may get shorter than 44 px but never below 32
+        try {
+          var irs = PIT.Interact && PIT.Interact.rects ? PIT.Interact.rects() : [];
+          for (var q2 = 0; q2 < irs.length; q2++) if (irs[q2].id === "ia:tv") {
+            var room = irs[q2].y - 2 - (cy + 2);
+            if (room < 88) rowH = Math.max(32, Math.floor(room / 2));
+          }
+        } catch (e2) {}
+        if (icon > rowH - 4) icon = Math.max(16, rowH - 4);
+      }
+      panel(cx, cy, cw, rowsN === 2 ? rowsN * rowH + 4 : icon + 12, "rgba(0,0,0,0.75)", PIT.PAL.cyan);
       owned.forEach(function (id, i) {
+        var r = Math.floor(i / perRow), c = i % perRow;
+        var inRow = r === 0 ? Math.min(perRow, owned.length) : owned.length - perRow;
+        var rowX = cx + (rowsN === 2 ? 4 : 6) + (perRow - inRow) * pitchX / 2;
+        if (rowsN === 2) {
+          var sx = rowX + c * pitchX, sy = cy + 2 + r * rowH;
+          drawCharmIcon(id, sx + (pitchX - icon) / 2, sy + (rowH - icon) / 2, icon);
+          btn("charm:" + id, sx, sy, pitchX, rowH, "", "cyan");
+          return;
+        }
         var ix = cx + 6 + gap / 2 + i * (icon + gap), iy = cy + 6;
         drawCharmIcon(id, ix, iy, icon);
         btn("charm:" + id, ix + icon / 2 - hitS / 2, iy + icon / 2 - hitS / 2, hitS, hitS, "", "cyan");
@@ -8870,10 +8899,10 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
   }
 
   // ---------- modals: how-to, menu, inspect ----------
-  function modalBox(h) {
+  function modalBox(h, maxW) {
     ctx.fillStyle = "rgba(0,0,0,0.62)";
     ctx.fillRect(0, 0, W, H);
-    var w = Math.min(W - L.padL - L.padR, 460);
+    var w = Math.min(W - L.padL - L.padR, maxW || 460);
     h = Math.min(h, H - L.top - 12);
     var x = (W - w) >> 1, y = Math.max(L.top, (H - h) >> 1);
     panel(x, y, w, h, "rgba(8,6,10,0.97)", PIT.PAL.magenta);
@@ -8909,13 +8938,23 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
       rows.push(["close", "CLOSE", "gold"]);
       // short screens (phone landscape) with the 7-row in-game menu: shrink row height/gap so CLOSE stays on screen
       var mBtn = BAR_BTN, mGap = 8, availH = H - L.top - 12;
+      var menuTwoCol = false;
       if (40 + rows.length * (mBtn + mGap) + 16 > availH) {
+        // v0.9.7: short wide screens (phone landscape): two columns of rows keep 48 px tall tap targets
+        if (W >= 640 && rows.length >= 6) menuTwoCol = true;
         mGap = 4;
         mBtn = Math.max(36, Math.min(BAR_BTN, Math.floor((availH - 56) / rows.length) - mGap));
       }
-      B = modalBox(40 + rows.length * (mBtn + mGap) + 16);
+      if (menuTwoCol) { mBtn = BAR_BTN; mGap = 8; }
+      var menuRowsN = menuTwoCol ? Math.ceil(rows.length / 2) : rows.length;
+      B = modalBox(40 + menuRowsN * (mBtn + mGap) + 16, menuTwoCol ? 640 : 0);
       PIT.drawRgbText(ctx, "MENU", B.x + 16, B.y + 12, 2, PIT.PAL.cyan, 1);
-      for (i = 0; i < rows.length; i++) btn(rows[i][0], B.x + 16, B.y + 36 + i * (mBtn + mGap), B.w - 32, mBtn, rows[i][1], rows[i][2]);
+      for (i = 0; i < rows.length; i++) {
+        if (menuTwoCol) {
+          var mcw = (B.w - 32 - 12) / 2, mcol = i % 2, mrow = Math.floor(i / 2);
+          btn(rows[i][0], B.x + 16 + mcol * (mcw + 12), B.y + 36 + mrow * (mBtn + mGap), mcw, mBtn, rows[i][1], rows[i][2]);
+        } else btn(rows[i][0], B.x + 16, B.y + 36 + i * (mBtn + mGap), B.w - 32, mBtn, rows[i][1], rows[i][2]);
+      }
     } else if (m.kind === "credits") {
       var cw2 = Math.min(W - L.padL - L.padR, 460);
       B = modalBox(H);
@@ -9252,6 +9291,8 @@ PIT.GIFWALL = [{"id":"g001","n":24,"c":6,"r":4,"s":192,"d":[140,140,140,140,140,
     hit: hit
   };
 })();
+
+
 
 
 /* ==== 50-game.js ==== */
