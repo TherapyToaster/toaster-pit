@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, and Dec 14 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, and Dec 19 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -401,3 +401,48 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g394 | Surreal Milkshake #2 | Kavimaz's Editions | Kavimaz | base | 2026-12-14 | https://opensea.io/assets/base/0x31D785074a1117c4f2b73A254390b4626BD49C84/4 | (not shown: drug and alcohol imagery (floating pills, psychedelic mushrooms, champagne bottle); pack content_flag, Coty: leave out)
 | g395 | KyOne #762. Back to the Front | Kylo's One Piece | Kylodzi | tezos | 2026-12-14 | https://objkt.com/tokens/KT1QZEjppCPvWq5VpZTkbaYCcyAj34dxgmtu/783 | (not shown: weapons (rifle cartridges and a mortar shell in a school backpack); pack content_flag, Coty: leave out)
 | g396 | The last recital - Skull of Luci | 🅃🄷🄴 🄻🄰🅂🅃 🅁🄴🄲🄸🅃🄰🄻 | Arctic | ethereum | 2026-12-14 | https://opensea.io/assets/ethereum/0x7d54FB87d694ae7376497cf67D04CdA572Ed8061/34 | (not shown: occult title (Lucifer) and a nude figure; pack content_flag, Coty: leave out)
+| g397 | Inferna | ARCHIVE Based Tokens | imposter | base | 2026-12-19 | https://opensea.io/assets/base/0xBDa535Ed0a922c41aE60a186174cF2f26e76C730/5 | (not shown: hell title ('Inferna'); pack note: title suggests hell)
+| g398 | The Bidders | ARCHIVE Editions | imposterEXE | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x883541C9136d97BbF6f8c0FA64072633e2926b2c/1 |
+| g399 | error_404 | Chaos Theory Editions | Velvet | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xB46D61bf63E0611DCdc61aA872b91Ea4Fdcf91D5/2 |
+| g400 | ₦ΞΞЯ ₵ØИϟŦЯµ₡Ŧ X | Chapter: New road X | emxart.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xAdD551D4F82c7Dc39c0f439A7C87F4e4A538BfB9/5 |
+| g401 | ₱Ξ₱Ξ.ΞXΞ AϟCΞИSłØИ ₱ЯØŦØCØⱠ X | Chapter: New road X | emxart.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xAdD551D4F82c7Dc39c0f439A7C87F4e4A538BfB9/7 | (not shown: held by Coty (relayed quote: "Hold it"), winged hooded Pepe figure; pack id gif-ee-exe-a-ceisloi-rotocol-x)
+| g402 | I'M BACK BABY | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-19 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/1 |
+| g403 | 𝐁𝐋𝐀𝐙𝐈𝐍𝐆 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-19 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/7 |
+| g404 | 𝐇𝐀𝐋𝐋𝐎𝐖 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-19 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/3 | (not shown: religious / saint-icon imagery (hooded skull with a spiked halo, saint-icon style); pack note)
+| g405 | 𝐍𝐄𝐎𝐍 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-19 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/5 |
+| g406 | 𝐏𝐀𝐍𝐈𝐂 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-19 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/6 |
+| g407 | 𝐖𝐈𝐍𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-19 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/4 | (not shown: religious / saint-icon imagery (radiant spiked halo behind a hooded skull))
+| g408 | ded skull | ded bid | ded bid en | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x7eA779F12C0d570780FD8bA7AA1C49369B9720bb/1 |
+| g409 | breaking bread, breaking even | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/22 | (not shown: religious / Dies Irae imagery (religious-painting style, finance wording); pack content_flag EXCLUDE)
+| g410 | margin call at the ball | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/20 | (not shown: religious / Dies Irae imagery (old-master ball scene, finance wording); pack content_flag EXCLUDE)
+| g411 | saint satoshi, the faceless | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/19 | (not shown: religious (saint) title and Dies Irae imagery ('saint satoshi, the faceless'); pack content_flag EXCLUDE)
+| g412 | the airdrop wedding feast | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/11 | (not shown: religious / Dies Irae imagery (Wedding at Cana style feast, crypto wording); pack content_flag EXCLUDE)
+| g413 | the alchemist of the mint | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/12 | (not shown: religious / Dies Irae imagery (religious/alchemical painting style); pack content_flag EXCLUDE)
+| g414 | the fortune teller of the ball | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/10 | (not shown: religious / Dies Irae imagery (old-master painting style); pack content_flag EXCLUDE)
+| g415 | the oracle automaton | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/17 | (not shown: religious / Dies Irae imagery (religious-painting style); pack content_flag EXCLUDE)
+| g416 | who sold the top | Dies Irae | anzomez.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x96811b74CdA0743dfeD9F42ef9200CB9D5c57AA4/23 | (not shown: religious / Dies Irae imagery (Last Supper composition, crypto wording); pack content_flag EXCLUDE)
+| g417 | ⁒· LΛB ·⁒ | DRK☠ΞVʘ | SoLjinN | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xCc45E1CB445eFB7Bedfad254C7Eb98E1A04979E3/29 |
+| g418 | ⸢☼ L☉☉MING ☼⸥ | DRK☠ΞVʘ | SoLjinN | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xCc45E1CB445eFB7Bedfad254C7Eb98E1A04979E3/20 |
+| g419 | beyond_being | Essendo | p0ng | tezos | 2026-12-19 | https://objkt.com/tokens/KT1Kj4hnVSkdWJ3E9tbYyzGAxquyGKvf14go/20 |
+| g420 | early_influencers | Essendo | p0ng | tezos | 2026-12-19 | https://objkt.com/tokens/KT1Kj4hnVSkdWJ3E9tbYyzGAxquyGKvf14go/19 |
+| g421 | Future Prophecy | Genetix | Obliquehead | tezos | 2026-12-19 | https://objkt.com/tokens/KT1VKVecbQX1PzZfBgXnqm57Fbek64A8jLW1/87 |
+| g422 | GLITCHTIZEN #86 | Glitch People. | grims.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x08B827B69E7c133A2773fEcF96D88bC3f7f184bE/86 |
+| g423 | GLITCHTIZEN #87 | Glitch People. | grims.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x08B827B69E7c133A2773fEcF96D88bC3f7f184bE/87 |
+| g424 | GLITCHTIZEN #88 | Glitch People. | grims.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x08B827B69E7c133A2773fEcF96D88bC3f7f184bE/88 |
+| g425 | GLITCHTIZEN #89 | Glitch People. | grims.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x08B827B69E7c133A2773fEcF96D88bC3f7f184bE/89 |
+| g426 | GLITCHTIZEN #90 | Glitch People. | grims.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x08B827B69E7c133A2773fEcF96D88bC3f7f184bE/90 |
+| g427 | GRIFTELATO | GRIFTELATO | killstrike.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x90d58Fbd91136fb23724adc7C9aCd051a7e57fC7/37 |
+| g428 | Eternal Voyage | hic et nunc | Ken Matsumura | tezos | 2026-12-19 | https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/887599 |
+| g429 | Back to Work | ICONÆ | Obliquehead | tezos | 2026-12-19 | https://objkt.com/tokens/KT1FoTrsVjDTmLbxmLgGwd9u7xW8itdzYQ8h/157 |
+| g430 | ROT $$$ | ICONÆ | Obliquehead | tezos | 2026-12-19 | https://objkt.com/tokens/KT1FoTrsVjDTmLbxmLgGwd9u7xW8itdzYQ8h/218 |
+| g431 | B4A4A4A4N_@ | NOISED | Revolue | tezos | 2026-12-19 | https://objkt.com/tokens/KT1FAxerjQkeYbhAWn4pirco43FVFoxEzxVL/9 |
+| g432 | Very Merry Xmas to The Near and The Dear Ones, The Old and The Young, Let's Hope It's a Good One Without Any Fear. | Raw Feelings of Glitch. | Grims. | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x050CbBDCda60f2aE53f575F516423088FEa46749/29 |
+| g433 | rektguy #6186 | Rektguy | rektsafe.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xB852c6b5892256C264Cc2C888eA462189154D8d7/6186 |
+| g434 | REQUIEM (428) | REQUIEM | scamart.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/428 |
+| g435 | REQUIEM (429) | REQUIEM | scamart.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/429 |
+| g436 | REQUIEM (430) | REQUIEM | scamart.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/430 |
+| g437 | REQUIEM (431) | REQUIEM | scamart.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/431 |
+| g438 | Become a meme | Searching the light ed. | arlekin-julia.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x22b681EE8B64A576DaDfFF6426FAB899c32842e3/15 |
+| g439 | Just Existing | T.S.O.N.T.A editions | AnG3L | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x4e1B201b5bF22a08c1F7A5d18c0196610F0971eE/3 |
+| g440 | ᶠᵉᵉᵈ ᵗʰᵉ ᵇⁱʳᵈˢ | try/hārder | awhurst.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x449ab33aCbf5d573C4f47b6774cabF83d9bd3701/15 |
+| g441 | 𝐑𝐄𝐀𝐏𝐄𝐑 𝐓𝐇𝐑𝐎𝐔𝐆𝐇 𝐓𝐇𝐄 𝐋𝐀𝐘𝐄𝐑𝐒 | 𝐑𝐄𝐀𝐏𝐄𝐑𝐕𝐄𝐑𝐒𝐄 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x1AD67578157B3105b47F799e5BA8aF890889d954/3 |
