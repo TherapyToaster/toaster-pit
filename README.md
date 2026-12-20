@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.9
+# Toaster Pit v0.9.10
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.10 — 6 more wall pieces (Dec 20 animation pack)
+
+The Dec 20 animation pack adds 8 GIFs (all by outside artists), compressed to about 0.27 MiB of WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use all 8 in the games". They went through the same pipeline as ids g442-g449, and every piece was screened by title, metadata and sampled frames. 6 are shown, credited to their artists from the pack metadata, Added 2026-12-20, tagged NEW, and hung first in rotation: g442 "_input" (p0ng); g443 "more_than this (being)" (p0ng); g445 "Dystopia" (causasui.eth); g446 "Acid Overtime" (Restless-M); g447 "Freedom Within Pain" (Restless-M); g449 "Lucky 7's" (AnG3L).
+
+2 are held back (they stay in the local sheets and in CREDITS, marked not shown): g444 "Crown Grung3" (real brand: Campbell's soup can with the Campbell's script logo); g448 "Hope in the Chaos" (religious / angel imagery: winged classical angel statue).
+
+All older wall art titles are unchanged. All previously held pieces (g332, g389, g394-g397, g401, g404, g407, g409-g416 and the rest) stay out. Nothing was deleted: /v0.9.3/ through /v0.9.9/ stay alongside /v0.9.10/.
 
 ## v0.9.9 — 33 more wall pieces (Dec 19 animation pack)
 

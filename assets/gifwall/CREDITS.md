@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, and Dec 19 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, and Dec 20 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -446,3 +446,11 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g439 | Just Existing | T.S.O.N.T.A editions | AnG3L | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x4e1B201b5bF22a08c1F7A5d18c0196610F0971eE/3 |
 | g440 | ᶠᵉᵉᵈ ᵗʰᵉ ᵇⁱʳᵈˢ | try/hārder | awhurst.eth | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x449ab33aCbf5d573C4f47b6774cabF83d9bd3701/15 |
 | g441 | 𝐑𝐄𝐀𝐏𝐄𝐑 𝐓𝐇𝐑𝐎𝐔𝐆𝐇 𝐓𝐇𝐄 𝐋𝐀𝐘𝐄𝐑𝐒 | 𝐑𝐄𝐀𝐏𝐄𝐑𝐕𝐄𝐑𝐒𝐄 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | ethereum | 2026-12-19 | https://opensea.io/assets/ethereum/0x1AD67578157B3105b47F799e5BA8aF890889d954/3 |
+| g442 | _input | Essendo | p0ng | tezos | 2026-12-20 | https://objkt.com/tokens/KT1Kj4hnVSkdWJ3E9tbYyzGAxquyGKvf14go/1 |
+| g443 | more_than this (being) | Essendo | p0ng | tezos | 2026-12-20 | https://objkt.com/tokens/KT1Kj4hnVSkdWJ3E9tbYyzGAxquyGKvf14go/6 |
+| g444 | Crown Grung3 | Evolutions | Obliquehead | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x078979f7364E73c48e7C6Db854fE110362C781D7/35 | (not shown: real brand (Campbell's soup can with the Campbell's script logo); pack note)
+| g445 | Dystopia | FLECT | causasui.eth | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0xC6FDf90eAB4C08451F3b09612c80c3892C87682D/20 |
+| g446 | Acid Overtime | Promise Of The Sun | Restless-M | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x9FA2B480233A8aE78E6EF3D243EE8b484a33F065/24 |
+| g447 | Freedom Within Pain | Promise Of The Sun | Restless-M | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x9FA2B480233A8aE78E6EF3D243EE8b484a33F065/19 |
+| g448 | Hope in the Chaos | Promise Of The Sun | Restless-M | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x9FA2B480233A8aE78E6EF3D243EE8b484a33F065/12 | (not shown: religious / angel imagery (winged classical angel statue))
+| g449 | Lucky 7's | Red Series | AnG3L | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x7b70916fDD618faBD431ee75Ce064edDb4063Fd4/15 |
