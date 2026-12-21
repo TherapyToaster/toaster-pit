@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.10
+# Toaster Pit v0.9.11
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.11 — 6 more wall pieces (Dec 21 animation pack)
+
+The Dec 21 animation pack has 9 files (7 GIFs and 2 MP4s): 1 is Coty's own art, Dead Channel Skullz "тнєяαρу", and 8 are by outside artists. One of the outside-artist files, gif-griftelato-dec21, is byte-identical (same SHA-256) to the GRIFTELATO GIF from the Dec 19 pack that is already in the game as g427, so it was skipped and not added again; g391 and g427 and their credits links are unchanged. That leaves 8 pieces, compressed to about 0.26 MiB of WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use the 7 new outside-artist pieces + my own piece (8 total)". They went through the same pipeline as ids g450-g457, and every piece was screened by title, metadata and sampled frames. 6 are shown, credited to their artists from the pack metadata, Added 2026-12-21, tagged NEW, and hung first in rotation: g450 "THERAPY" (Coty Lake, own art; leads the own-art frames); g451 "44% attested XCOPY Triangles" (frankiehigh.eth); g453 "FROST" (Nawhsan); g454 "moonshot" (failure001.tez); g456 "trador #2" (imposterEXE); g457 "Othervane" (blues).
+
+2 are held back (they stay in the local sheets and in CREDITS, marked not shown): g452 "DOWN BUT NOT OUT" (religious imagery: scarecrow figure with outstretched arms on a cross-shaped post, crucifixion form); g455 "this is art #3" (real brand trade dress: Louis Vuitton LV monogram covering the "rich" skull).
+
+All older wall art titles are unchanged. All previously held pieces (g332, g389, g394-g397, g401, g404, g407, g409-g416, g444, g448 and the rest) stay out. Nothing was deleted: /v0.9.3/ through /v0.9.10/ stay alongside /v0.9.11/.
 
 ## v0.9.10 — 6 more wall pieces (Dec 20 animation pack)
 

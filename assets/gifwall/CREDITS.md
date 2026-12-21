@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, and Dec 20 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, and Dec 21 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -454,3 +454,11 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g447 | Freedom Within Pain | Promise Of The Sun | Restless-M | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x9FA2B480233A8aE78E6EF3D243EE8b484a33F065/19 |
 | g448 | Hope in the Chaos | Promise Of The Sun | Restless-M | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x9FA2B480233A8aE78E6EF3D243EE8b484a33F065/12 | (not shown: religious / angel imagery (winged classical angel statue))
 | g449 | Lucky 7's | Red Series | AnG3L | ethereum | 2026-12-20 | https://opensea.io/assets/ethereum/0x7b70916fDD618faBD431ee75Ce064edDb4063Fd4/15 |
+| g450 | тнєяαρу | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's Dead Channel Skullz | Coty Lake | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0x60ffC204C19e80B9C51AdF881abdAadf41f85C78/1 |
+| g451 | 44% attested XCOPY Triangles | FRANKIEHIGH.ETH ART | frankiehigh.eth | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xa5fBCEa4c49B9934AF5e8Ba819bf5C59D7F1a20B/22 |
+| g452 | DOWN BUT NOT OUT | Nawhsan - Editions | Nawhsan | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xF1c30f6E0c0a6970Db394283A74C5dA8F7b42E24/17 | (not shown: religious imagery (scarecrow figure with outstretched arms on a cross-shaped post, crucifixion form))
+| g453 | FROST | Nawhsan - Editions | Nawhsan | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xF1c30f6E0c0a6970Db394283A74C5dA8F7b42E24/18 |
+| g454 | moonshot | Not | failure001.tez | tezos | 2026-12-21 | https://objkt.com/tokens/KT1HtQeASkUu2JxfqW1PX2FgSvMwYKs4R9pW/45 |
+| g455 | this is art #3 | this is art | lineofakc.eth | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xFA1800DC0D10B4DB6D2506c60E486B9D3A98e43B/8 | (not shown: real brand trade dress (Louis Vuitton LV monogram covering the 'rich' skull))
+| g456 | trador #2 | TRADORS | imposterEXE | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0x1FD23F88A093B61aE5f9708AB318214083836c44/2 |
+| g457 | 𝑶𝒕𝒉𝒆𝒓𝒗𝒂𝒏𝒆 | 𝑶𝒕𝒉𝒆𝒓𝒗𝒂𝒏𝒆 | blues | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xE3055FFBdf71843dB4bF0EdA03B58165a4519Ea2/1 |
