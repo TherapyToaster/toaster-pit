@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.11
+# Toaster Pit v0.9.12
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.12 — 34 more wall pieces (Dec 22 animation pack)
+
+The Dec 22 animation pack has 58 files (57 GIFs and 1 MP4, all by outside artists; 0 byte-identical duplicates against earlier packs), compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 58 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g458-g515, and every piece was screened by title, metadata and sampled frames. 34 are shown, credited to their artists from the pack metadata, Added 2026-12-22, tagged NEW, and hung first in rotation: g462 "Almost Still Life #6" (neuromancer); g463 "Republic Banana ><" (Cinthia Ponce); g464 "The disturbing skull #1" (Cinthia Ponce); g465 "Degen Roadtrip" (XYZ_Madness); g466 "\"The Enigma of the Crystal Skull\" #1" (Cinthia Ponce); g467 "Dokuro no Kaiga" (Cinthia Ponce); g469 "Guricchi Sukaru #01" (Cinthia Ponce); g471 "WE ARE ALIVE WITH HOPE" (ArtClub1983 | ETH); g473 "Rhythmic Malfunction" (GD); g475 "Analogue Glitch 030" (GD); g476 "Deadly Temptation" (Unwanted); g478 "Skull 001" (GD); g479 "Skull 004" (GD); g480 "Skull and Crossbones" (GD); g481 "Skull-popper" (failure001.tez); g484 "Portraits of the End" (3:15 & gonz); g485 "Dead Signal" (jrdsctt); g486 "pers-pek-TEEV #5" (Cinthia Ponce); g487 "The Glitched Smirk" (0xEdwoods); g489 "Skullconomics" (XYZ_Madness); g490 "The Last Link in Reality" (XYZ_Madness); g492 "SKULLBYTE #121" (XYZ_Madness); g493 "OK" (Wasteman Goldmineovich); g494 "GRIFTERS FEED & FEEDERS GRIFT CHOPPED UP LINED OUT EDITION" (Illest.tez); g499 "CORNED BEEF" (Wasteman Goldmineovich); g502 "Dead Window" (Unwanted); g505 "Living Dead" (Unwanted); g506 "Picture Frame" (Unwanted); g507 "Royal Trap" (Unwanted); g509 "Unwanted Idea" (Unwanted); g512 "Skull_Match 2" (I'mSkullV); g513 "The third eye" (I'mSkullV); g514 "glitchtober8_27: infest" (jrdsctt); g515 "glitchtober8_30: bind" (jrdsctt).
+
+24 pieces from this pack are held back from the walls: g458 "Batman and Pikachu at lunch" (third-party IP and McDonald's brand); g459 "Imposter Syndrome" (McDonald's cup); g460 "Tomato Soup" (Campbell's soup can); g461 "Almost Still Life #2" (Pepe frog IP); g468 "Old school" (smoking); g470 "McDownalds" (McDonald's branding/parody); g472 "Cybertoterdenza" (Tesla Cybertruck brand); g474 "Afterlife Soda" (Tezos/XTZ crypto ticker/logo and Gundam/Zaku mecha IP); g477 "oldmoney" (Bitcoin symbol); g482 "Fucking flight feather" (profanity in title); g483 "spark in the dark" (smoking); g488 "Camphell's Soup Cans" (Campbell's parody and hell pun); g491 "The Last Believer" (Tezos flag/HODL slogan and religious-adjacent title); g495 "Coke N' a Smoke" (Pepe frog, McDonald's cup, Coke title, smoking); g496 "Frog In Cup" (Pepe frog, McDonald's cup, smoking); g497 "McDeathald's" (McDonald's parody and crude humor); g498 "BAD HARE DAY" (smoking); g500 "this is art #1" (McDonald's fry cartons); g501 "Broken Bones" (halo/religious imagery); g503 "Death by Design" (smoking and halo); g504 "Dreams" (hanging-by-the-neck imagery); g508 "Spotlight" (gore/blood imagery); g510 "Unwanted Smokin Bro" (smoking); g511 "War is Money" (war imagery and title).
+
+All 457 older wall art entries and titles are unchanged. All previously held pieces (g332, g389, g394-g397, g401, g404, g407, g409-g416, g444, g448, g452, g455 and the rest) stay out. Nothing was deleted: /v0.9.3/ through /v0.9.11/ stay alongside /v0.9.12/.
 
 ## v0.9.11 — 6 more wall pieces (Dec 21 animation pack)
 

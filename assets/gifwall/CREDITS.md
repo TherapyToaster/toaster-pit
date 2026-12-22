@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, and Dec 21 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, and Dec 22 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -462,3 +462,61 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g455 | this is art #3 | this is art | lineofakc.eth | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xFA1800DC0D10B4DB6D2506c60E486B9D3A98e43B/8 | (not shown: real brand trade dress (Louis Vuitton LV monogram covering the 'rich' skull))
 | g456 | trador #2 | TRADORS | imposterEXE | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0x1FD23F88A093B61aE5f9708AB318214083836c44/2 |
 | g457 | 𝑶𝒕𝒉𝒆𝒓𝒗𝒂𝒏𝒆 | 𝑶𝒕𝒉𝒆𝒓𝒗𝒂𝒏𝒆 | blues | ethereum | 2026-12-21 | https://opensea.io/assets/ethereum/0xE3055FFBdf71843dB4bF0EdA03B58165a4519Ea2/1 |
+| g458 | Batman and Pikachu at lunch | 2024 | Shilly Preston | tezos | 2026-12-22 |  | (not shown: third-party IP (Batman, Pikachu) and real brand (McDonald's golden arches sign and cups))
+| g459 | Imposter Syndrome | 2025 | Shilly Preston | tezos | 2026-12-22 |  | (not shown: real brand (McDonald's golden arches cup on the table))
+| g460 | Tomato Soup | 2025 | Shilly Preston | tezos | 2026-12-22 |  | (not shown: real brand (Campbell's soup can with Campbell's script logo))
+| g461 | Almost Still Life #2 | Almost Still Life | neuromancer | ethereum | 2026-12-22 |  | (not shown: third-party IP (Pepe frog in the bouquet))
+| g462 | Almost Still Life #6 | Almost Still Life | neuromancer | ethereum | 2026-12-22 |  |
+| g463 | Republic Banana  >< | ARTCIN | Cinthia Ponce | tezos | 2026-12-22 |  |
+| g464 | The disturbing skull #1 | ARTCIN | Cinthia Ponce | tezos | 2026-12-22 |  |
+| g465 | Degen Roadtrip | ASCIIism | XYZ_Madness | tezos | 2026-12-22 |  |
+| g466 | "The Enigma of the Crystal Skull" #1 | DARK ART  by Cinthia Ponce | Cinthia Ponce | tezos | 2026-12-22 |  |
+| g467 | Dokuro no Kaiga (髑髏の絵画) | DARK ART  by Cinthia Ponce | Cinthia Ponce | tezos | 2026-12-22 |  |
+| g468 | Old school | DARK ART  by Cinthia Ponce | Cinthia Ponce | tezos | 2026-12-22 |  | (not shown: smoking (lit cigarette in the skull's mouth))
+| g469 | グリッチスカル Guricchi Sukaru #01 | DARK ART  by Cinthia Ponce | Cinthia Ponce | tezos | 2026-12-22 |  |
+| g470 | McDownalds | declassified | yeethz | tezos | 2026-12-22 |  | (not shown: real brand (McDonald's visor with golden arches logo and name parody))
+| g471 | WE ARE ALIVE WITH HOPE | Digital Relics | ArtClub1983 / ETH | ethereum | 2026-12-22 |  |
+| g472 | Cybertoterdenza | Fine Trash | Shilly Preston | tezos | 2026-12-22 |  | (not shown: real brand (Tesla Cybertruck shape and Cybertruck-style wordmark))
+| g473 | Rhythmic Malfunction | Glitches | GD | tezos | 2026-12-22 |  |
+| g474 | Afterlife Soda | hic et nunc | Ken Matsumura | tezos | 2026-12-22 |  | (not shown: real crypto ticker/logo (TEZOS, XTZ, Tezos logo) and third-party IP (Gundam/Zaku-style mecha))
+| g475 | Analogue Glitch 030 | hic et nunc | GD | tezos | 2026-12-22 |  |
+| g476 | Deadly Temptation | hic et nunc | Unwanted | tezos | 2026-12-22 |  |
+| g477 | oldmoney | hic et nunc | desultor | tezos | 2026-12-22 |  | (not shown: real crypto logo (Bitcoin symbol in the corners))
+| g478 | Skull 001 | hic et nunc | GD | tezos | 2026-12-22 |  |
+| g479 | Skull 004 | hic et nunc | GD | tezos | 2026-12-22 |  |
+| g480 | Skull and Crossbones | hic et nunc | GD | tezos | 2026-12-22 |  |
+| g481 | Skull-popper | Just Failed Fantasy | failure001.tez | tezos | 2026-12-22 |  |
+| g482 | Fucking flight feather | meaning | P. Pnd | tezos | 2026-12-22 |  | (not shown: profanity in the title ('Fucking flight feather'))
+| g483 | spark in the dark | Not | failure001.tez | tezos | 2026-12-22 |  | (not shown: smoking (hooded skeleton lighting a cigarette))
+| g484 | Portraits of the End | Objktoscope | 3:15 & gønz | tezos | 2026-12-22 |  |
+| g485 | 𝕯𝖊𝖆𝖉 𝕾𝖎𝖌𝖓𝖆𝖑 | objrdsctkt | jrdsctt | tezos | 2026-12-22 |  |
+| g486 | pers-pek-TEEV #5 | Perspective artistique | Cinthia Ponce | tezos | 2026-12-22 |  |
+| g487 | The Glitched Smirk | PETSCII | 0xEdwoods | tezos | 2026-12-22 |  |
+| g488 | Camphell's Soup Cans | Pop Art | 0xEdwoods | tezos | 2026-12-22 |  | (not shown: real brand (Campbell's soup can parody) and hell pun in the title ('Camphell's'))
+| g489 | Skullconomics | Pure AI Madness | XYZ_Madness | tezos | 2026-12-22 |  |
+| g490 | The Last Link in Reality | Pure AI Madness | XYZ_Madness | tezos | 2026-12-22 |  |
+| g491 | The Last Believer | Skull Card Collection 2025 - Not | failure001.tez | tezos | 2026-12-22 |  | (not shown: real crypto logo and slogan (Tezos logo on flag, 'HODL THE FLAG UP') and religious-adjacent title ('Believer'))
+| g492 | SKULLBYTE #121 | SKULLBYTE | XYZ_Madness | tezos | 2026-12-22 |  |
+| g493 | OK™ | strategies of failure | Wasteman Goldmineovich | tezos | 2026-12-22 |  |
+| g494 | GRIFTERS FEED & FEEDERS GRIFT CHOPPED UP LINED OUT EDITION | The Illestbrand Glitched House | Illest.tez | tezos | 2026-12-22 |  |
+| g495 | Coke N' a Smoke | The NFT Bargain Bin™ | Wasteman Goldmineovich | tezos | 2026-12-22 |  | (not shown: third-party IP (Pepe frog), real brands (McDonald's cup, 'Coke' in title), and smoking (lit cigarette))
+| g496 | Frog In Cup | The NFT Bargain Bin™ | Wasteman Goldmineovich | tezos | 2026-12-22 |  | (not shown: third-party IP (Pepe frog), real brand (McDonald's cup), and smoking (cigarette butt))
+| g497 | McDeathald's | The NFT Bargain Bin™ | Wasteman Goldmineovich | tezos | 2026-12-22 |  | (not shown: real brand parody (McDonald's name parody and red cap) and crude humor (vomiting green goo))
+| g498 | BAD HARE DAY | The UN-branded | Illest.tez | tezos | 2026-12-22 |  | (not shown: smoking (lit cigarette with rising smoke in middle frames))
+| g499 | CORNED BEEF | The Vanguard | Wasteman Goldmineovich | tezos | 2026-12-22 |  |
+| g500 | this is art #1 | this is art | lineofakc.eth | ethereum | 2026-12-22 |  | (not shown: real brand (McDonald's golden arches fry cartons))
+| g501 | Broken Bones | Unwanted | Unwanted | tezos | 2026-12-22 |  | (not shown: religious / angel imagery (glowing halo above the skeleton's head))
+| g502 | Dead Window | Unwanted | Unwanted | tezos | 2026-12-22 |  |
+| g503 | Death by Design | Unwanted | Unwanted | tezos | 2026-12-22 |  | (not shown: smoking (lit cigarette with smoke) and religious / angel imagery (halo above skull))
+| g504 | Dreams | Unwanted | Unwanted | tezos | 2026-12-22 |  | (not shown: hanging / self-harm imagery (skeleton hanging by the neck from a balloon string))
+| g505 | Living Dead | Unwanted | Unwanted | tezos | 2026-12-22 |  |
+| g506 | Picture Frame | Unwanted | Unwanted | tezos | 2026-12-22 |  |
+| g507 | Royal Trap | Unwanted | Unwanted | tezos | 2026-12-22 |  |
+| g508 | Spotlight | Unwanted | Unwanted | tezos | 2026-12-22 |  | (not shown: gore / blood imagery (skull weeping blood into a red pool))
+| g509 | Unwanted Idea | Unwanted | Unwanted | tezos | 2026-12-22 |  |
+| g510 | Unwanted Smokin Bro | Unwanted | Unwanted | tezos | 2026-12-22 |  | (not shown: smoking (skeleton smoking a lit cigarette; 'Smokin' in title))
+| g511 | War is Money | Unwanted | Unwanted | tezos | 2026-12-22 |  | (not shown: war imagery and title ('War is Money', skeleton soldier in ARMY uniform and helmet))
+| g512 | Skull_Match 2 | XxCOxX | I'mSkullⓋ | tezos | 2026-12-22 |  |
+| g513 | The third eye | XxCOxX | I'mSkullⓋ | tezos | 2026-12-22 |  |
+| g514 | glitchtober8_27: ɨnfɇsŧ | ǥłɨŧȼħŧøƀɇɍ VƗƗƗ | jrdsctt | tezos | 2026-12-22 |  |
+| g515 | glitchtober8_30: ƀɨnđ | ǥłɨŧȼħŧøƀɇɍ VƗƗƗ | jrdsctt | tezos | 2026-12-22 |  |
