@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.12
+# Toaster Pit v0.9.13
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.13 — 16 more wall pieces (Dec 23 animation pack)
+
+The Dec 23 animation pack has 20 files (19 GIFs and 1 MP4, all by outside artists; 0 byte-identical duplicates against earlier packs), compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 20 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g516-g535, and every piece was screened by title, metadata and sampled frames. 16 are shown, credited to their artists from the pack metadata, Added 2026-12-23, tagged NEW, and hung first in rotation: g517 "A Garden for the Hollow" (queenofmeme.eth); g518 "GATES_CCXXIII" (LILIDYZ); g519 "The King of Death" (katakuri art); g520 "DOPAMINE" (LILIDYZ); g521 "RECORD" (LILIDYZ); g522 "Cheesy" (lowbrow); g523 "The Loudest Motel" (Sareen Levinia); g524 "Metallic Grace" (Beny); g525 "The Winning Card" (Beny); g527 "digital relic" (Da'Nici); g528 "extra juice" (desultor.eth); g529 "GENIE" (INA VARE); g530 "Neuraxis" (cap'n); g531 "OldSkull" (V5MT); g533 "Third Eye Engage - Psychic Skelly" (MykNash); g535 "LONER_II" (LILIDYZ).
+
+4 pieces from this pack are held back from the walls: g516 "Love Beyond the Bones" (suggestive/revealing outfit and romantic/sexualized styling; flagged in pack README); g526 "Devil's Kiss" (smoking and devil/hell title; flagged in pack README); g532 "The Four Horsemen of the Anthropocene" (raw bloody meat/carcasses in later frames and biblical/apocalypse title); g534 "HIGHEST_II" (drugs — rolled dollar bill, pile of pills, "HIGHEST" title — and religious cross pendant).
+
+All 515 older wall art entries and titles are unchanged. All 114 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.12/ stay alongside /v0.9.13/.
 
 ## v0.9.12 — 34 more wall pieces (Dec 22 animation pack)
 

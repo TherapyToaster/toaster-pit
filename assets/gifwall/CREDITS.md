@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, and Dec 22 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, and Dec 23 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -520,3 +520,23 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g513 | The third eye | XxCOxX | I'mSkullⓋ | tezos | 2026-12-22 |  |
 | g514 | glitchtober8_27: ɨnfɇsŧ | ǥłɨŧȼħŧøƀɇɍ VƗƗƗ | jrdsctt | tezos | 2026-12-22 |  |
 | g515 | glitchtober8_30: ƀɨnđ | ǥłɨŧȼħŧøƀɇɍ VƗƗƗ | jrdsctt | tezos | 2026-12-22 |  |
+| g516 | Love Beyond the Bones | Dreams States | mrbeny.eth | ethereum | 2026-12-23 |  | (not shown: suggestive / revealing outfit and romantic/sexualized styling (flagged in pack README))
+| g517 | A Garden for the Hollow | Faded & Framed | queenofmeme.eth | ethereum | 2026-12-23 |  |
+| g518 | GATES_CCXXIII | GATES_DAILY | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-23 |  |
+| g519 | The King of Death | katakuri art | katakuri art | ethereum | 2026-12-23 |  |
+| g520 | DOPAMINE | LILICUTS | LILIDYZ | ethereum | 2026-12-23 |  |
+| g521 | RECORD | LILICUTS | LILIDYZ | ethereum | 2026-12-23 |  |
+| g522 | Cheesy | sandbox | lowbrow | tezos | 2026-12-23 |  |
+| g523 | The Loudest Motel | Thank You, in Every Light | Sareen Levinia | ethereum | 2026-12-23 |  |
+| g524 | Metallic Grace | The upside down world | Beny | tezos | 2026-12-23 |  |
+| g525 | The Winning Card | The upside down world | Beny | tezos | 2026-12-23 |  |
+| g526 | Devil's Kiss | Weird▲Klub Gallery Collection | Amy DiGi | tezos | 2026-12-23 |  | (not shown: smoking (lit cigarette in mouth; flagged in pack README) and devil/hell title ('Devil's Kiss'))
+| g527 | digital relic | Weird▲Klub Gallery Collection | Da'Nici | tezos | 2026-12-23 |  |
+| g528 | extra juice | Weird▲Klub Gallery Collection | desultor.eth | tezos | 2026-12-23 |  |
+| g529 | GENIE | Weird▲Klub Gallery Collection | INA VARE | tezos | 2026-12-23 |  |
+| g530 | Neuraxis | Weird▲Klub Gallery Collection | cap'n | tezos | 2026-12-23 |  |
+| g531 | OldSkull | Weird▲Klub Gallery Collection | V5MT | tezos | 2026-12-23 |  |
+| g532 | The Four Horsemen of the Anthropocene | Weird▲Klub Gallery Collection | Kyle Flemmer | tezos | 2026-12-23 |  | (not shown: gore / blood imagery (raw bloody meat and carcasses in later frames) and biblical/apocalypse title ('The Four Horsemen'))
+| g533 | Third Eye Engage - Psychic Skelly | Weird▲Klub Gallery Collection | MykNash | tezos | 2026-12-23 |  |
+| g534 | HIGHEST_II | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-23 |  | (not shown: drugs (rolled dollar bill and pile of colorful pills; 'HIGHEST' title) and religious imagery (cross pendant))
+| g535 | LONER_II | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-23 |  |
