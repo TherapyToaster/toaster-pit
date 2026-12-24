@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.13
+# Toaster Pit v0.9.14
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.14 — 7 more wall pieces (Dec 24 animation pack)
+
+The Dec 24 animation pack has 9 files (8 GIFs and 1 MP4, all by outside artists; 0 byte-identical duplicates against earlier packs), compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 9 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g536-g544, and every piece was screened by title, metadata and sampled frames. 7 are shown, credited to their artists from the pack metadata, Added 2026-12-24, tagged NEW, and hung first in rotation: g536 "Il Maggiordomo" (XYZ_Madness); g537 "All I Got For Xmas Was Coal" (ExWhyZed); g538 "The Night Santa Flew Through My Toy Town" (Edward J); g539 "Addicted" (eyang); g542 "Living Canvas / HANDSOME DEATH" (ArtClub1983 | ETH); g543 "The Silent Kiss" (Destined Death); g544 "I Held a Light for You" (KaCe).
+
+2 pieces from this pack are held back from the walls: g540 "#1" (real brands: Coca-Cola and Pepsi cans with full logos); g541 "#3" (real brands: McDonald's golden arches fry cartons and KFC Colonel Sanders bucket).
+
+All 535 older wall art entries and titles are unchanged. All 118 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.13/ stay alongside /v0.9.14/.
 
 ## v0.9.13 — 16 more wall pieces (Dec 23 animation pack)
 

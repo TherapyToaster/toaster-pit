@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, and Dec 23 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, and Dec 24 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -540,3 +540,12 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g533 | Third Eye Engage - Psychic Skelly | Weird▲Klub Gallery Collection | MykNash | tezos | 2026-12-23 |  |
 | g534 | HIGHEST_II | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-23 |  | (not shown: drugs (rolled dollar bill and pile of colorful pills; 'HIGHEST' title) and religious imagery (cross pendant))
 | g535 | LONER_II | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-23 |  |
+| g536 | Il Maggiordomo | ASCIIism | XYZ_Madness | tezos | 2026-12-24 |  |
+| g537 | All I Got For Xmas Was Coal | Chaos & Madness | ExWhyZed | ethereum | 2026-12-24 |  |
+| g538 | The Night Santa Flew Through My Toy Town | Digital Daydreams | Edward J | tezos | 2026-12-24 |  |
+| g539 | Addicted | Levis | eyang | ethereum | 2026-12-24 |  |
+| g540 | #1 | solitudeeditions | lineofakc.eth | ethereum | 2026-12-24 |  | (not shown: real brands (Coca-Cola and Pepsi cans with full logos))
+| g541 | #3 | solitudeeditions | lineofakc.eth | ethereum | 2026-12-24 |  | (not shown: real brands (McDonald's golden arches fry cartons and KFC Colonel Sanders bucket))
+| g542 | Living Canvas / HANDSOME DEATH | Still Frames | ArtClub1983 / ETH | ethereum | 2026-12-24 |  |
+| g543 | The Silent Kiss | The Anatomy of Silence #2 | Destined Death | ethereum | 2026-12-24 |  |
+| g544 | I Held a Light for You | XXX | KaCe | ethereum | 2026-12-24 |  |
