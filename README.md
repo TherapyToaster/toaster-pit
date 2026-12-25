@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.14
+# Toaster Pit v0.9.15
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.15 — 13 more wall pieces (Dec 25 animation pack)
+
+The Dec 25 animation pack has 17 files (12 GIFs, 4 MP4s, and 1 animated WebP: 4 own-art GLITCHED SKULLZ by Coty Lake and 13 by outside artists; 0 byte-identical duplicates against earlier packs), compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, add my 4 own GLITCHED SKULLZ and I have permission to use these 13 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g545-g561, and every piece was screened by title, metadata and sampled frames. 13 are shown, credited to their artists from the pack metadata, Added 2026-12-25, tagged NEW, and hung first in rotation (with Coty's 4 new GLITCHED SKULLZ leading all four own-art frames): g545 "GLITCHED SKULLZ #021" (Coty Lake, own art); g546 "GLITCHED SKULLZ #024" (Coty Lake, own art); g547 "GLITCHED SKULLZ #026" (Coty Lake, own art); g548 "GLITCHED SKULLZ #055" (Coty Lake, own art); g549 "A Christmas Gift From Luna" (ZahraJafari); g550 "The 2026 GlitchGang Christmas Tree" (Artmancer404, animated WebP); g552 "cr33d" (artbrock34); g555 "NOISY REAPER" (RED REAPER); g556 "Unnecessary Luxury" (Aboo); g557 "Another Year Beside You" (KaCe); g559 "Cinema" (Ryuji); g560 "Grief Charmer" (krowbar); g561 "Da Cult" (SoLjinN).
+
+4 pieces from this pack are held back from the walls: g551 "job application" (real brand: McDonald's golden arches sign and red McDonald's logo); g553 "surviv3" (real crypto logos and price bars: Bitcoin logo, Ethereum diamond logo, candlestick chart); g554 "< f c u ked  >" (profanity in title and spray-painted "YOU FUCKER" text in the art); g558 "Fcukke" (profanity in title and TV screens and double middle fingers).
+
+All 544 older wall art entries and titles are unchanged. All 120 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.14/ stay alongside /v0.9.15/.
 
 ## v0.9.14 — 7 more wall pieces (Dec 24 animation pack)
 

@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, and Dec 24 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, and Dec 25 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -549,3 +549,20 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g542 | Living Canvas / HANDSOME DEATH | Still Frames | ArtClub1983 / ETH | ethereum | 2026-12-24 |  |
 | g543 | The Silent Kiss | The Anatomy of Silence #2 | Destined Death | ethereum | 2026-12-24 |  |
 | g544 | I Held a Light for You | XXX | KaCe | ethereum | 2026-12-24 |  |
+| g545 | GLITCHED SKULLZ #021 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-25 |  |
+| g546 | GLITCHED SKULLZ #024 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-25 |  |
+| g547 | GLITCHED SKULLZ #026 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-25 |  |
+| g548 | GLITCHED SKULLZ #055 | G̷L̷I̷T̷C̷H̷E̷D S̷K̷U̷L̷L̷Z⚡💀 by 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭 | Coty Lake | ethereum | 2026-12-25 |  |
+| g549 | A Christmas Gift From Luna | A Christmas Gift From Luna | ZahraJafari | ethereum | 2026-12-25 |  |
+| g550 | The 2026 GlitchGang Christmas Tree | C0D3R3ALM | Artmancer404 | tezos | 2026-12-25 |  |
+| g551 | job application | cow's editions | lineofakc.eth | ethereum | 2026-12-25 |  | (not shown: real brand (McDonald's golden arches sign and red McDonald's logo))
+| g552 | cr33d | cr33d | art₿rock34 | ethereum | 2026-12-25 |  |
+| g553 | surviv3 | Crypt0 Lif3 | art₿rock34 | ethereum | 2026-12-25 |  | (not shown: real crypto logos and price bars (Bitcoin logo, Ethereum diamond logo, candlestick chart))
+| g554 | < f c u ked  > | c๏ɭɭค๒๏яค†๏яร | m0dest | ethereum | 2026-12-25 |  | (not shown: profanity in title ('< f c u ked  >') and spray-painted 'YOU FUCKER' text in the art (flagged in pack README))
+| g555 | 𝐍𝐎𝐈𝐒𝐘 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-25 |  |
+| g556 | Unnecessary Luxury | Drawings Of Everything | Aboo | base | 2026-12-25 |  |
+| g557 | Another Year Beside You | For Friends | KaCe | ethereum | 2026-12-25 |  |
+| g558 | Fcukke | For Friends | KaCe | ethereum | 2026-12-25 |  | (not shown: profanity in title and TV screens ('Fcukke' / 'fuckke!'; flagged in pack README) and rude gestures (double middle fingers))
+| g559 | Cinema | TouchOfcolor | Ryuji | ethereum | 2026-12-25 |  |
+| g560 | Grief Charmer | Uncertain Doubt | krowbar | ethereum | 2026-12-25 |  |
+| g561 | ☆ 𝔇𝔞 ℭ𝔲𝔩𝔱 ☆ | V!BZ // ØxGLITCH | SoLjinN | ethereum | 2026-12-25 |  |
