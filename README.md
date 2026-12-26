@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.15
+# Toaster Pit v0.9.16
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.16 — 6 more wall pieces (Dec 26 animation pack)
+
+The Dec 26 animation pack has 9 outside-artist files (8 GIFs and 1 MOV). One file, akcedition26 "maxpainandfrens soup", is byte-identical (same SHA-256) to g013 from the Nov 29 base pack, so it was skipped without disturbing g013 or its credits link. The remaining 8 unique pieces (7 GIFs and 1 MOV routed through ffmpeg) were compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 9 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g562-g569, and every piece was screened by title, metadata and sampled frames. 6 are shown, credited to their artists from the pack metadata, Added 2026-12-26, tagged NEW, and hung first in rotation: g564 "Still Waiting" (Dadaist); g565 "Calibration Test" (Skllzrmy); g566 "_happy_holidays" (Glitchy Times | failure002); g567 "Zugaikotsu" (Kavimaz, MOV); g568 "BOXER" (arctefact.eth); g569 "dawn melancholy" (SoLjinN).
+
+2 pieces from this pack are held back from the walls: g562 "Goddamn Martini" (religious imagery — Jesus crucified on a cross — and profanity in the title); g563 "Ruins of Luxury" (real brand trade dress: Louis Vuitton LV monogram and quatrefoil pattern covering the skulls).
+
+All 561 older wall art entries and titles are unchanged. All 124 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.15/ stay alongside /v0.9.16/.
 
 ## v0.9.15 — 13 more wall pieces (Dec 25 animation pack)
 

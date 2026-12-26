@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, and Dec 25 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, and Dec 26 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -566,3 +566,11 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g559 | Cinema | TouchOfcolor | Ryuji | ethereum | 2026-12-25 |  |
 | g560 | Grief Charmer | Uncertain Doubt | krowbar | ethereum | 2026-12-25 |  |
 | g561 | ☆ 𝔇𝔞 ℭ𝔲𝔩𝔱 ☆ | V!BZ // ØxGLITCH | SoLjinN | ethereum | 2026-12-25 |  |
+| g562 | Goddamn Martini | Glitch | Dadaist | ethereum | 2026-12-26 |  | (not shown: religious imagery (Jesus crucified on a cross) and profanity in the title ('Goddamn Martini'))
+| g563 | Ruins of Luxury | Glitch | Dadaist | ethereum | 2026-12-26 |  | (not shown: real brand trade dress (Louis Vuitton LV monogram and quatrefoil pattern covering the skulls))
+| g564 | Still Waiting | Glitch | Dadaist | ethereum | 2026-12-26 |  |
+| g565 | Calibration Test | Just Stuff | Skllzrmy | tezos | 2026-12-26 |  |
+| g566 | _happy_holidays | open objkt | Glitchy Times / failure002 | tezos | 2026-12-26 |  |
+| g567 | Zugaikotsu | open objkt | Kavimaz | tezos | 2026-12-26 |  |
+| g568 | BOXER | OPEN SCOURGE | arctefact.eth | ethereum | 2026-12-26 |  |
+| g569 | ɗąաղ ʍҽӀąղçհօӀվ | Quantum Vortex | SoLjinN | tezos | 2026-12-26 |  |
