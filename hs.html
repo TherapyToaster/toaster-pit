@@ -4136,6 +4136,7 @@ PIT.colorMat = function (hex, opts) {
   };
 
   PIT.payDeadline = function (state) {
+    try{window.__ttHS&&window.__ttHS(state.totalWon|0)}catch(e){}
     var total = state.banked + state.loose;
     if (total >= state.debt) {
       // spend from loose first, then bank
