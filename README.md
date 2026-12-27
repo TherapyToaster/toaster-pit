@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.16
+# Toaster Pit v0.9.17
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.17 — 3 more wall pieces (Dec 27 animation pack)
+
+The Dec 27 animation pack has 4 outside-artist files (3 GIFs and 1 MP4), with 0 byte-identical duplicates against earlier packs (SHA-256 checked against every earlier pack and within the pack). They were compressed to WebP sheets at 160px cells / 16 frames / quality 40 (the MP4 routed through ffmpeg). Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 4 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g570-g573, and every piece was screened by title, metadata and sampled frames. 3 are shown, credited to their artists from the pack metadata, Added 2026-12-27, tagged NEW, and hung first in rotation: g571 "Nostalgia Kills" (vaaan); g572 "Merry Christmas" (Unique.art); g573 "OUTCAST" (reMIKz).
+
+1 piece from this pack is held back from the walls: g570 "big bang: Big Mac" (real brand: McDonald's golden arches logo and "mcdonald's" wordmark on the delivery box; the title is the McDonald's Big Mac name).
+
+All 569 older wall art entries and titles are unchanged. All 126 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.16/ stay alongside /v0.9.17/.
 
 ## v0.9.16 — 6 more wall pieces (Dec 26 animation pack)
 

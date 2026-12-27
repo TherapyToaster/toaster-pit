@@ -574,3 +574,7 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g567 | Zugaikotsu | open objkt | Kavimaz | tezos | 2026-12-26 |  |
 | g568 | BOXER | OPEN SCOURGE | arctefact.eth | ethereum | 2026-12-26 |  |
 | g569 | ɗąաղ ʍҽӀąղçհօӀվ | Quantum Vortex | SoLjinN | tezos | 2026-12-26 |  |
+| g570 | big bang: Big Mac | akcedition26 | lineofakc.eth | ethereum | 2026-12-27 |  | (not shown: real brand (McDonald's golden arches logo and 'mcdonald's' wordmark on the delivery box; title 'big bang: Big Mac' is the McDonald's Big Mac name))
+| g571 | Nostalgia Kills | DIMORPHOUS DISPLAY | vaaan | ethereum | 2026-12-27 |  |
+| g572 | Merry Christmas✨ | open objkt | Unique.art 🌟 | tezos | 2026-12-27 |  |
+| g573 | OUTCAST | OUTCAST | reMIKz | ethereum | 2026-12-27 |  |
