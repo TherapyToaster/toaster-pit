@@ -578,3 +578,9 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g571 | Nostalgia Kills | DIMORPHOUS DISPLAY | vaaan | ethereum | 2026-12-27 |  |
 | g572 | Merry Christmas✨ | open objkt | Unique.art 🌟 | tezos | 2026-12-27 |  |
 | g573 | OUTCAST | OUTCAST | reMIKz | ethereum | 2026-12-27 |  |
+| g574 | Exhibit A | Glitch | Dadaist | ethereum | 2026-12-27b |  |
+| g575 | McHorror | Glitch | Dadaist | ethereum | 2026-12-27b |  | (not shown: real brand (skeleton Ronald McDonald with red hair in a McDonald's uniform, yellow Golden Arches 'M' logo on the cap, vest and fry carton))
+| g576 | Rat Poison.gif | Rat Poison.gif | (collection creator; see link) | ethereum | 2026-12-27b |  |
+| g577 | remains #4 | remains... | badfren | ethereum | 2026-12-27b |  | (not shown: smoking (skull portrait with a cigarette in its mouth; pack note))
+| g578 | Living Canvas / UNHOLY GARDEN | Still Frames | ArtClub1983 / ETH | ethereum | 2026-12-27b |  | (not shown: hell/unholy title ('Living Canvas / UNHOLY GARDEN'))
+| g579 | ☠ 𝕯𝖊𝖆𝖉 𝕲𝖆𝖘 ☠ | V!BZ // ØxGLITCH | SoLjinN | ethereum | 2026-12-27b |  | (not shown: smoking (skull with a lit cigarette in its mouth and smoke))

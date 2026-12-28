@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.17
+# Toaster Pit v0.9.18
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.18 — 2 more wall pieces (Dec 27 evening animation pack)
+
+The Dec 27 evening animation pack has 6 GIFs by outside artists (one with an unresolved artist), with 0 byte-identical duplicates against earlier packs (SHA-256 checked against every earlier pack and within the pack). They were compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 6 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g574-g579, and every piece was screened by title, metadata and sampled frames. 2 are shown, credited from the pack metadata, Added 2026-12-27 (evening pack), tagged NEW, and hung first in rotation: g574 "Exhibit A" (Dadaist); g576 "Rat Poison.gif" (artist unresolved in the token metadata, so credited to its collection, never an invented name).
+
+4 pieces from this pack are held back from the walls: g575 "McHorror" (real brand: skeleton Ronald McDonald with red hair in a McDonald's uniform, yellow Golden Arches "M" logo on the cap, vest and fry carton); g577 "remains #4" (smoking: skull portrait with a cigarette in its mouth); g578 "Living Canvas / UNHOLY GARDEN" (hell/unholy title); g579 "Dead Gas" (smoking: skull with a lit cigarette in its mouth and smoke).
+
+All 573 older wall art entries and titles are unchanged. All 127 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.17/ stay alongside /v0.9.18/.
 
 ## v0.9.17 — 3 more wall pieces (Dec 27 animation pack)
 
