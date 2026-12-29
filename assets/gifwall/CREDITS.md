@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, and Dec 26 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, and Dec 29 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -584,3 +584,5 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g577 | remains #4 | remains... | badfren | ethereum | 2026-12-27b |  | (not shown: smoking (skull portrait with a cigarette in its mouth; pack note))
 | g578 | Living Canvas / UNHOLY GARDEN | Still Frames | ArtClub1983 / ETH | ethereum | 2026-12-27b |  | (not shown: hell/unholy title ('Living Canvas / UNHOLY GARDEN'))
 | g579 | ☠ 𝕯𝖊𝖆𝖉 𝕲𝖆𝖘 ☠ | V!BZ // ØxGLITCH | SoLjinN | ethereum | 2026-12-27b |  | (not shown: smoking (skull with a lit cigarette in its mouth and smoke))
+| g580 | The Last Arrow is Human | ARTIFICIAL MESSIAH WAR | kungfuhavestyle.eth | ethereum | 2026-12-29 |  | (not shown: religious and war collection name ('ARTIFICIAL MESSIAH WAR', shown on the in-game credit card) and war imagery (armored mounted archer drawing a bow on a battlefield))
+| g581 | WELL | OUT OF SYSTEM | killstrike.eth | ethereum | 2026-12-29 |  |

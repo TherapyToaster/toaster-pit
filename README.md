@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.18
+# Toaster Pit v0.9.19
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.19 — 1 more wall piece (Dec 29 animation pack)
+
+The Dec 29 animation pack has 2 outside-artist GIFs, with 0 byte-identical duplicates against earlier packs (SHA-256 checked against every earlier pack and within the pack). They were compressed to WebP sheets at 160px cells / 16 frames / quality 40. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 2 outside-artist pieces (screen & hold anything breaking content rules)". They went through the same pipeline as ids g580-g581, and both pieces were screened by title, collection name, metadata and sampled frames. 1 is shown, credited to its artist from the pack metadata, Added 2026-12-29, tagged NEW, and hung first in rotation (Dec 27 evening and morning pieces fill the remaining frames): g581 "WELL" (killstrike.eth).
+
+1 piece from this pack is held back from the walls: g580 "The Last Arrow is Human" (religious and war collection name "ARTIFICIAL MESSIAH WAR", which would show on the in-game credit card, and war imagery: an armored mounted archer drawing a bow on a battlefield).
+
+All 579 older wall art entries and titles are unchanged. All 131 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.18/ stay alongside /v0.9.19/.
 
 ## v0.9.18 — 2 more wall pieces (Dec 27 evening animation pack)
 
