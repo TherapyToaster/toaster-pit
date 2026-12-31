@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, and Dec 29 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, and Dec 30 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -586,3 +586,23 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g579 | ☠ 𝕯𝖊𝖆𝖉 𝕲𝖆𝖘 ☠ | V!BZ // ØxGLITCH | SoLjinN | ethereum | 2026-12-27b |  | (not shown: smoking (skull with a lit cigarette in its mouth and smoke))
 | g580 | The Last Arrow is Human | ARTIFICIAL MESSIAH WAR | kungfuhavestyle.eth | ethereum | 2026-12-29 |  | (not shown: religious and war collection name ('ARTIFICIAL MESSIAH WAR', shown on the in-game credit card) and war imagery (armored mounted archer drawing a bow on a battlefield))
 | g581 | WELL | OUT OF SYSTEM | killstrike.eth | ethereum | 2026-12-29 |  |
+| g582 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's GOᒪᗪEᑎ ᗩᖇᑕᕼEᔕ | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ░N░o░t░ ░A░r░t░ | Coty Lake | ethereum | 2026-12-30 | https://opensea.io/assets/ethereum/0x2A11d2E8e03F4DC03911218aFB55ae1d6Dd7E90F/3 | (not shown: real brand (McDonald's golden-arches M sign; skeleton in a red cap and red/yellow striped shirt holding a takeout bag))
+| g583 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ᴰᴱᴬᴰ ᴬᴵᴿ | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ░N░o░t░ ░A░r░t░ | Coty Lake | ethereum | 2026-12-30 | https://opensea.io/assets/ethereum/0x2A11d2E8e03F4DC03911218aFB55ae1d6Dd7E90F/1 |
+| g584 | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ░N░o░t░ ░A░r░t░ | 〽️®️Ƭᴏᴀ𝙎ᴛʏ🎭's ░N░o░t░ ░A░r░t░ | Coty Lake | ethereum | 2026-12-30 | https://opensea.io/assets/ethereum/0x2A11d2E8e03F4DC03911218aFB55ae1d6Dd7E90F/2 |
+| g585 | humanity #04 | Black & White | lowbrow | tezos | 2026-12-30 | https://objkt.com/tokens/KT1MjcXxLLq9mEmS8UNUoVGxjdYpsoZAWq5N/53 |
+| g586 | 𝐀𝐒𝐇 & 𝐅𝐋𝐀𝐌𝐄 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-30 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/8 |
+| g587 | TherapyToasted | Generative | Jt3ss | tezos | 2026-12-30 | https://objkt.com/tokens/KT1DrRA92VP8tosfdurBWiGuc1VyR6hwXynB/0 |
+| g588 | A Forgotten Joy in the Crowd | Glitch | Dadaist | ethereum | 2026-12-30 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/91 |
+| g589 | King Soup | Glitch | Dadaist | ethereum | 2026-12-30 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/52 |
+| g590 | Sad Artist Hours. | Glitch Kitsch. | Grims. | tezos | 2026-12-30 | https://objkt.com/tokens/KT1QAN69MpwjvM9n7b4P6saExjYYyuLTG2uq/92 | (not shown: smoking (skeleton holding a lit cigarette to its mouth, with rising smoke))
+| g591 | URLORT | hic et nunc | XYZ_Madness | tezos | 2026-12-30 | https://objkt.com/tokens/KT1RJ6PbjHpwc3M5rw5s2Nbmefwbuwbdxton/562397 |
+| g592 | Still Loud Inside | Loud Quiet | Soma | tezos | 2026-12-30 | https://objkt.com/tokens/KT1Xv8CfHsLu2tPc8xupwGV4E5hA1usDFttb/1 |
+| g593 | Comfort | open objkt | I'mSkullⓋ | tezos | 2026-12-30 | https://objkt.com/tokens/KT1XaCf6gkjFnKg3QmPfn6gep53moMvjkj1E/52150 |
+| g594 | Extraterrestrial Enigma | Pixeltopia | XYZ_Madness | tezos | 2026-12-30 | https://objkt.com/tokens/KT1CY8nu5yjJCpapLaFLu9pKcgYSuiRuGVak/13 |
+| g595 | Who Is Laughing Now? | SAM | SAM | tezos | 2026-12-30 | https://objkt.com/tokens/KT1Bhy5pqndid9Kb4Diw3cU1ejLmvzpZ8oeQ/194 |
+| g596 | Game Over | The Happy Valley | I'mSkullⓋ | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VHoxXoYX9LYEKe1AjPHaRq3zPZ4cZd6my/11645 |
+| g597 | Unwanted Kingpin | Unwanted | Unwanted | tezos | 2026-12-30 | https://objkt.com/tokens/KT1AYdh1abAmfD7SZ5CZxA5mSHzrwv5PQfFa/5 | (not shown: weapon (skeleton gangster firing a gun))
+| g598 | COUCHSURF | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/110 |
+| g599 | CRASHOUT | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/127 |
+| g600 | ONELASTHIT | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/153 | (not shown: smoking (drug-use title; skeletons appear to be smoking))
+| g601 | OVERDOSE | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/74 | (not shown: drugs (drug-overdose title and imagery of many pills))

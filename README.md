@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.19
+# Toaster Pit v0.9.20
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,14 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.20 — 15 more wall pieces (Dec 30 animation pack)
+
+The Dec 30 animation pack has 21 files (18 GIFs and 3 MP4s): 3 are Coty's own art from Not Art, and 18 are by outside artists. SHA-256 was checked against every earlier pack and within the pack. One file, "GRIFTELATO" by killstrike.eth, is byte-identical to g427 and was skipped; g391 and g427 and their credits are unchanged. The remaining 20 originals were compressed to WebP sheets at 160px cells / 16 frames / quality 40 as ids g582-g601. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 18 outside-artist pieces (screen & hold anything breaking content rules)". Every remaining piece was screened by title, collection name, metadata and sampled frames. 15 are shown, credited to their artists from the pack metadata, Added 2026-12-30, tagged NEW, and hung first in rotation (Coty's two own pieces lead the own-art frames): g583 "DEAD AIR" (Coty Lake, own art); g584 "Not Art" (Coty Lake, own art); g585 "humanity #04" (lowbrow); g586 "ASH & FLAME REAPER" (RED REAPER); g587 "TherapyToasted" (Jt3ss); g588 "A Forgotten Joy in the Crowd" (Dadaist); g589 "King Soup" (Dadaist); g591 "URLORT" (XYZ_Madness); g592 "Still Loud Inside" (Soma); g593 "Comfort" (I'mSkullV); g594 "Extraterrestrial Enigma" (XYZ_Madness); g595 "Who Is Laughing Now?" (SAM); g596 "Game Over" (I'mSkullV); g598 "COUCHSURF" (LILIDYZ); g599 "CRASHOUT" (LILIDYZ).
+
+5 pieces from this pack are held back from the walls: g582 "GOLDEN ARCHES" (real brand (McDonald's golden-arches M sign; skeleton in a red cap and red/yellow striped shirt holding a takeout bag)); g590 "Sad Artist Hours" (smoking (skeleton holding a lit cigarette to its mouth, with rising smoke)); g597 "Unwanted Kingpin" (weapon (skeleton gangster firing a gun)); g600 "ONELASTHIT" (smoking (drug-use title; skeletons appear to be smoking)); g601 "OVERDOSE" (drugs (drug-overdose title and imagery of many pills)).
+
+All 581 older wall art entries and titles are unchanged. All 132 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.19/ stay alongside /v0.9.20/.
 
 ## v0.9.19 — 1 more wall piece (Dec 29 animation pack)
 
