@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.20
+# Toaster Pit v0.9.21
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,16 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.21 — 6 more wall pieces (Dec 31 animation pack)
+
+The Dec 31 animation pack has 10 outside-artist files (9 GIFs and 1 MP4), with 0 byte-identical duplicates against earlier packs or within the pack (checked by SHA-256). They were compressed from the originals to WebP sheets at 160px cells / 16 frames / quality 40 (the MP4 routed through ffmpeg) as ids g602-g611. Coty's permission, relayed by Skullz Game Studio (quoted): "Yes, I have permission to use these 10 outside-artist pieces (screen & hold anything breaking content rules)". Every piece was screened by title, collection name, metadata and frames. 6 are shown, credited to their artists from the pack metadata, Added 2026-12-31, tagged NEW, and hung first in rotation: g602 "𝐆𝐋𝐈𝐓𝐂𝐇𝐈𝐍𝐆 𝐑𝐄𝐀𝐏𝐄𝐑" (𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑); g604 "Glitch in the simulation" (blues); g607 "MIDAS" (reMIKz); g608 "REQUIEM (436)" (scamart.eth); g609 "Alone in the Glow" (Somaaa); g611 "Living canvas / DEAD SIGNAL" (ArtClub1983 | ETH).
+
+4 pieces from this pack are held back from the walls: g603 "The Last Happy Meal" (real brand (McDonald's golden arches, McDonald's wordmarks, Ronald McDonald-style skeleton and branded fries and drink; title uses the McDonald's Happy Meal trademark)); g605 "Last Smoke" (smoking (smoking skeleton amid dark red imagery)); g606 "Devilish Intelligence." (devil title ('Devilish Intelligence.')); g610 "250" (smoking (grotesque portrait with a cigarette)).
+
+REQUIEM (436) was checked for photosensitive flashing in both the original and the encoded sheet. Its fast changes affect only a small, scattered part of the image, below the WCAG area threshold.
+
+All 601 older wall art entries and titles are unchanged. All 137 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.20/ stay alongside /v0.9.21/.
 
 ## v0.9.20 — 15 more wall pieces (Dec 30 animation pack)
 

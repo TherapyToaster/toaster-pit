@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, and Dec 30 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, and Dec 31 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -606,3 +606,13 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g599 | CRASHOUT | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/127 |
 | g600 | ONELASTHIT | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/153 | (not shown: smoking (drug-use title; skeletons appear to be smoking))
 | g601 | OVERDOSE | ＬＩＬＩＤＹＺＴＯＰＩＡ 🍷 | 𝙻𝙸𝙻𝙸𝙳𝚈𝚉  🍷 | tezos | 2026-12-30 | https://objkt.com/tokens/KT1VNQRvZYd5v9UMcoGJxhzT8ZK1oympNW7X/74 | (not shown: drugs (drug-overdose title and imagery of many pills))
+| g602 | 𝐆𝐋𝐈𝐓𝐂𝐇𝐈𝐍𝐆 𝐑𝐄𝐀𝐏𝐄𝐑 | DARKNESS - THE WORLD OF RED REAPER 💪💀 | 𝐑𝐄𝐃 𝐑𝐄𝐀𝐏𝐄𝐑 | tezos | 2026-12-31 | https://objkt.com/tokens/KT19epXpAxJfoDJJLpDnjcA7G9FyFTxMaC5D/13 |
+| g603 | The Last Happy Meal | Glitch | Dadaist | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xeE3a38220cd044b00D68b7a1c58d0E705888E456/738 | (not shown: real brand (McDonald's golden arches, McDonald's wordmarks, Ronald McDonald-style skeleton and branded fries and drink; title uses the McDonald's Happy Meal trademark))
+| g604 | Glitch in the simulation | Glitch in the simulation | blues | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0x9395Ffc029E3C95cbF415fb9De6C4A8367521286/1 |
+| g605 | Last Smoke | Mind Distortion | GUWD | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xAcfe34e56eDfEb9Fe4f71Fc61d9460537032F088/4 | (not shown: smoking (smoking skeleton amid dark red imagery))
+| g606 | Devilish Intelligence. | MONOGLITCH. | Grims. | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xaE8628Aa5AF7E796379d966f2eb9F207aB1eebd7/22 | (not shown: devil title ('Devilish Intelligence.'))
+| g607 | MIDAS | REMIKZ | reMIKz | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0x6B8FD9a588be98f3967F92c8aA5Efd05dC1B0745/19 |
+| g608 | REQUIEM (436) | REQUIEM | scamart.eth | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/436 |
+| g609 | Alone in the Glow | Small Hours | Somaaa | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0x1BA6f4f294c0c755Ba7d25Ef5425DfcBf4C76ab8/5 |
+| g610 | 250 | sorry about your face | m0dest | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xfffB555aA99C740B9870b2e5669E7158D2bb6c78/111 | (not shown: smoking (grotesque portrait with a cigarette))
+| g611 | Living canvas / DEAD SIGNAL | Still Frames | ArtClub1983 / ETH | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xd96Fbe15433188C8ae42c0c70243154d390a836b/20 |
