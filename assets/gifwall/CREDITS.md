@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, and Dec 31 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, Dec 31, and Dec 31 evening additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -616,3 +616,17 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g609 | Alone in the Glow | Small Hours | Somaaa | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0x1BA6f4f294c0c755Ba7d25Ef5425DfcBf4C76ab8/5 |
 | g610 | 250 | sorry about your face | m0dest | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xfffB555aA99C740B9870b2e5669E7158D2bb6c78/111 | (not shown: smoking (grotesque portrait with a cigarette))
 | g611 | Living canvas / DEAD SIGNAL | Still Frames | ArtClub1983 / ETH | ethereum | 2026-12-31 | https://opensea.io/assets/ethereum/0xd96Fbe15433188C8ae42c0c70243154d390a836b/20 |
+| g612 | Butter Sold Here | Anonymous Nobody’s Not-So-Supermarket | Anonymous Nobody | base | 2026-12-31b | https://opensea.io/assets/base/0xd796A15662F8862CDB16aB31Cd682F568EbFf776/2770 |
+| g613 | Fuck Soup | KnownOriginDigitalAsset | OfficialAnonymousNobody | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0xABB3738f04Dc2Ec20f4AE4462c3d069d02AE045B/20281043 | (not shown: profanity in the title and art)
+| g614 | New Year | Mind Distortion | GUWD | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0xAcfe34e56eDfEb9Fe4f71Fc61d9460537032F088/10 |
+| g615 | Glitchburger Fries | OpenSea Shared Storefront | OpenSea Shared Storefront | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0x495f947276749Ce646f68AC8c248420045cb7b5e/36485824513700346925635491140101516969102708701637270493589643295063988502628 |
+| g616 | Pixel Dead Air #064 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/64 |
+| g617 | Pixel Dead Air #065 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/65 |
+| g618 | Pixel Dead Air #066 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/66 |
+| g619 | Pixel Dead Air #067 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/67 |
+| g620 | Pixel Dead Air #068 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/68 |
+| g621 | Pixel Dead Air #069 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/69 |
+| g622 | Pixel Dead Air #070 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/70 |
+| g623 | Pixel Dead Air #071 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/71 |
+| g624 | BLOOM | Spectrum of Selves | eitzi.eth | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0x528aBE68C9cB965208cD1bbaF7Ba0ac03B7620Ca/4 |
+| g625 | Proof of War (STATIC) | Statics by BURNNT | burnnt | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0xE8b021f8e139d168F7Ddba0d483214450c8c9038/2 | (not shown: war imagery and war title ('Proof of War (STATIC)'; glitch skull with glowing red eyes, from the Statics by BURNNT series))

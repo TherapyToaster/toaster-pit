@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.21
+# Toaster Pit v0.9.22
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,16 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.22 — 12 more wall pieces (Dec 31 evening animation pack)
+
+The Dec 31 evening animation pack has 14 outside-artist GIFs, with 0 byte-identical duplicates against earlier packs or within the pack (checked by SHA-256). They were compressed from the originals to WebP sheets at 160px cells / 16 frames / quality 40 as ids g612-g625. Coty's standing approval of Dec 31 allows outside-artist pieces to be added automatically, subject to the content rules. Every piece was screened by title, collection name, metadata and frames. 12 are shown, credited from the pack metadata, Added 2026-12-31b, tagged NEW, and hung first in rotation: g612 "Butter Sold Here" (Anonymous Nobody); g614 "New Year" (GUWD); g615 "Glitchburger Fries" (OpenSea Shared Storefront); g616 "Pixel Dead Air #064" (Pixel Dead Air); g617 "Pixel Dead Air #065" (Pixel Dead Air); g618 "Pixel Dead Air #066" (Pixel Dead Air); g619 "Pixel Dead Air #067" (Pixel Dead Air); g620 "Pixel Dead Air #068" (Pixel Dead Air); g621 "Pixel Dead Air #069" (Pixel Dead Air); g622 "Pixel Dead Air #070" (Pixel Dead Air); g623 "Pixel Dead Air #071" (Pixel Dead Air); g624 "BLOOM" (eitzi.eth).
+
+2 pieces from this pack are held back from the walls: g613 "Fuck Soup" (profanity in the title and art); g625 "Proof of War (STATIC)" (war imagery and war title).
+
+All eight Pixel Dead Air previews animate and are distinct from one another and from earlier pieces. None of the shown pieces exceeds the WCAG flashing threshold.
+
+All 611 older wall art entries and titles are unchanged. All 141 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.21/ stay alongside /v0.9.22/.
 
 ## v0.9.21 — 6 more wall pieces (Dec 31 animation pack)
 
