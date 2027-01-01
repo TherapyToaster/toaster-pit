@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.22
+# Toaster Pit v0.9.23
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,16 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.23 — 4 more wall pieces (Jan 1, 2027 animation pack)
+
+The Jan 1, 2027 animation pack has 7 outside-artist GIFs, with 0 byte-identical duplicates against earlier packs or within the pack (checked by SHA-256). They were compressed from the originals to WebP sheets at 160px cells / 16 frames / quality 40 as ids g626-g632. Coty's standing approval of Dec 31 allows outside-artist pieces to be added automatically, subject to the content rules. Every piece was screened by title, collection name, metadata and frames. 4 are shown, credited from the pack metadata, Added 2027-01-01, tagged NEW, and hung first in rotation: g626 "My dear is a DARK place" (Empty Soul Prime); g627 "Hooded Fren #009" (badfren); g629 "Hooded Fren #022" (badfren); g630 "Hooded Fren #023" (badfren).
+
+3 pieces from this pack are held back from the walls: g628 "Hooded Fren #010" (smoking); g631 "Sacred Coca Cola" (real Coca-Cola branding, religious imagery, and strong flashing); g632 "Red Reign" (blood-like red drips, ambiguous).
+
+All four Hooded Fren pieces were checked for general and red flashing in both the original and the encoded 16-frame playback; all are below the WCAG thresholds. They are distinct from one another.
+
+All 625 older wall art entries and titles are unchanged. All 143 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.22/ stay alongside /v0.9.23/.
 
 ## v0.9.22 — 12 more wall pieces (Dec 31 evening animation pack)
 

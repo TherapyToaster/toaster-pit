@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, Dec 31, and Dec 31 evening additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, Dec 31, Dec 31 evening, and Jan 1, 2027 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -630,3 +630,10 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g623 | Pixel Dead Air #071 | Pixel Dead Air | Pixel Dead Air | robinhood | 2026-12-31b | https://robinhoodchain.blockscout.com/token/0x6350585d3DC1682495120Ad0ef5a8aab4E24E8AA/instance/71 |
 | g624 | BLOOM | Spectrum of Selves | eitzi.eth | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0x528aBE68C9cB965208cD1bbaF7Ba0ac03B7620Ca/4 |
 | g625 | Proof of War (STATIC) | Statics by BURNNT | burnnt | ethereum | 2026-12-31b | https://opensea.io/assets/ethereum/0xE8b021f8e139d168F7Ddba0d483214450c8c9038/2 | (not shown: war imagery and war title ('Proof of War (STATIC)'; glitch skull with glowing red eyes, from the Statics by BURNNT series))
+| g626 | My dear is a DARK place... | Divide... | Empty Soul Prime | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0xf36e1F0A2dd89c929a60e36e2A937dF6DEd19A6f/5 |
+| g627 | Hooded Fren #009 | HOODED FRENS | badfren | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x8274D9587816DAE923Bd3Ee35cc5f35960599D36/9 |
+| g628 | Hooded Fren #010 | HOODED FRENS | badfren | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x8274D9587816DAE923Bd3Ee35cc5f35960599D36/10 | (not shown: smoking (hooded skull with a cigarette with a glowing red tip))
+| g629 | Hooded Fren #022 | HOODED FRENS | badfren | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x8274D9587816DAE923Bd3Ee35cc5f35960599D36/22 |
+| g630 | Hooded Fren #023 | HOODED FRENS | badfren | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x8274D9587816DAE923Bd3Ee35cc5f35960599D36/23 |
+| g631 | Sacred Coca Cola | Love and Demons | Velvet | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0xe8919D88c1cd366e8577523B9d276D0525D38262/35 | (not shown: real brand (Coca-Cola), religious imagery, and strong flashing)
+| g632 | Red Reign | SK00L | denkur.eth | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x5d688216BAdBD922465750f0B814bC12CCd6eb9F/28 | (not shown: blood-like red drips (ambiguous; crowned skeleton covered in bright red vertical streaks))
