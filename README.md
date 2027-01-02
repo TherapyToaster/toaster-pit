@@ -1,4 +1,4 @@
-# Toaster Pit v0.9.23
+# Toaster Pit v0.9.24
 
 A Mr. Toasty slot-machine roguelike. You're in the basement for a therapy session, and you owe crumbs to the Breadlord. Pull the cursed 3×5 Toaster Slot, buy charms from the vending fridge, and pay each deadline — or get burnt.
 
@@ -9,6 +9,16 @@ Rebuild after editing `src/` or `vendor/`:
     python3 build.py
 
 CloverPit is a gameplay-loop reference only. Every name, symbol, charm, and line is original. This is not real-money gambling.
+
+## v0.9.24 — 9 more wall pieces (Jan 2, 2027 animation pack)
+
+The Jan 2, 2027 animation pack has 13 outside-artist files (12 GIFs and 1 MP4), with 0 byte-identical duplicates against earlier packs or within the pack (checked by SHA-256). They were compressed from the originals to WebP sheets at 160px cells / up to 16 frames / quality 40 (the MP4 routed through ffmpeg) as ids g633-g645. Coty's standing approval of Dec 31 allows outside-artist pieces to be added automatically, subject to the content rules. Every piece was screened by title, collection name, metadata and frames. 9 are shown, credited from the pack metadata, Added 2027-01-02, tagged NEW, and hung first in rotation: g633 "1989 to 5" (contentking.eth); g634 "in the backyard" (contentking.eth); g636 "framed" (contentking.eth); g637 "meditate" (contentking.eth); g638 "2027" (INA VARE); g640 "Last Lovers" (SoLjinN); g641 "REQUIEM (445)" (scamart.eth); g642 "REQUIEM (446)" (scamart.eth); g644 "this is art #9" (lineofakc.eth).
+
+4 pieces from this pack are held back from the walls: g635 "OFF CAMERA" (photosensitive flashing (rapid high-contrast cuts in the original MP4 exceed the WCAG general-flash threshold)); g639 "Glitch in The Matrix" (third-party IP references in the title ('Glitch in The Matrix') and collection ('LAST ØF US editions')); g643 "FIYA" (photosensitive flashing (rapid fire-to-black flashing exceeds WCAG general and red-flash thresholds)); g645 "▪︎ ₿ ΛＮＫＲ▪︎" (real crypto logo in the title (Bitcoin symbol ₿)).
+
+FIYA, OFF CAMERA, REQUIEM (445) and REQUIEM (446) were checked for general and red flashing in both the original and the encoded playback.
+
+All 632 older wall art entries and titles are unchanged. All 146 previously held pieces stay out. Nothing was deleted: /v0.9.3/ through /v0.9.23/ stay alongside /v0.9.24/.
 
 ## v0.9.23 — 4 more wall pieces (Jan 1, 2027 animation pack)
 

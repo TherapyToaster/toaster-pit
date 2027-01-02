@@ -1,7 +1,7 @@
 # Toaster Pit: animated NFT wall credits
 
 Every animated piece on the Toaster Pit walls, credited to its collection and artist. Coty Lake's own work (GLITCHED SKULLZ, Mr. Toasty's Skullz) is credited to Coty Lake.
-Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, Dec 31, Dec 31 evening, and Jan 1, 2027 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
+Coty Lake says he has each artist's permission to show these pieces in his games (Nov 29 pack, and the Nov 30, Dec 1, Dec 2, Dec 3, Dec 5, Dec 6, Dec 7, Dec 11, Dec 14, Dec 19, Dec 20, Dec 21, Dec 22, Dec 23, Dec 24, Dec 25, Dec 26, Dec 27, Dec 29, Dec 30, Dec 31, Dec 31 evening, Jan 1, 2027, and Jan 2, 2027 additions). Artist names come from objkt.com (Tezos), token metadata, or the ENS name of the contract owner (Ethereum); otherwise the collection's creator is credited and the link points to the piece.
 
 | # | Piece | Collection | Artist | Chain | Added | Link |
 |---|---|---|---|---|---|---|
@@ -637,3 +637,16 @@ Coty Lake says he has each artist's permission to show these pieces in his games
 | g630 | Hooded Fren #023 | HOODED FRENS | badfren | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x8274D9587816DAE923Bd3Ee35cc5f35960599D36/23 |
 | g631 | Sacred Coca Cola | Love and Demons | Velvet | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0xe8919D88c1cd366e8577523B9d276D0525D38262/35 | (not shown: real brand (Coca-Cola), religious imagery, and strong flashing)
 | g632 | Red Reign | SK00L | denkur.eth | ethereum | 2027-01-01 | https://opensea.io/assets/ethereum/0x5d688216BAdBD922465750f0B814bC12CCd6eb9F/28 | (not shown: blood-like red drips (ambiguous; crowned skeleton covered in bright red vertical streaks))
+| g633 | 1989 to 5 | back when things were cool | contentking.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xfe45d080d3F6A252206A68232cd6B6A96260e99E/1 |
+| g634 | in the backyard | back when things were cool | contentking.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xfe45d080d3F6A252206A68232cd6B6A96260e99E/3 |
+| g635 | OFF CAMERA | EDITIONS // 2027 | cinziagabrielph.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0x1CE64d3e7F452484f6D024c0375d2EE8d57f9667/1 | (not shown: photosensitive flashing (rapid high-contrast cuts in the original MP4 exceed the WCAG general-flash threshold))
+| g636 | framed | Fractals | contentking.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xBF0eE47b8aCe05F52cdFBe3ba8ADf84aE9ca3e48/1 |
+| g637 | meditate | Fractals | contentking.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xBF0eE47b8aCe05F52cdFBe3ba8ADf84aE9ca3e48/3 |
+| g638 | 2027 | INA VARE | INA VARE | tezos | 2027-01-02 | https://objkt.com/tokens/KT1Cn8faCFLAR9ZSEgeTw6Nmu2KgrLrZ4ARx/15 |
+| g639 | Glitch in The Matrix | LAST ØF US editions | PePe SB | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0x3a96F1Aacd3107F9122aAEc4bF6AC3c4aba8F46a/16 | (not shown: third-party IP references in the title ('Glitch in The Matrix') and collection ('LAST ØF US editions'))
+| g640 | Last Lovers | Quantum Vortex | SoLjinN | tezos | 2027-01-02 | https://objkt.com/tokens/KT1VVwPimKAcJrC4jcBcQbGswjtiE9rJc2Qt/15 |
+| g641 | REQUIEM (445) | REQUIEM | scamart.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/445 |
+| g642 | REQUIEM (446) | REQUIEM | scamart.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xED53f98d51be0319e95E3D5C6F59a82C43F7C24b/446 |
+| g643 | FIYA | SPOOKY SZN | Coyody | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0x962A609Fe3De87c9C4A44da9D9c4df3afB19d51B/4 | (not shown: photosensitive flashing (rapid fire-to-black flashing exceeds WCAG general and red-flash thresholds))
+| g644 | this is art #9 | this is art | lineofakc.eth | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xFA1800DC0D10B4DB6D2506c60E486B9D3A98e43B/2 |
+| g645 | ▪︎ ₿ ΛＮＫＲ▪︎ | V!BZ // ØxGLITCH | SoLjinN | ethereum | 2027-01-02 | https://opensea.io/assets/ethereum/0xe08be9bF4a2dED4CeC9BF9fb6466C25bB87E1696/3 | (not shown: real crypto logo in the title (Bitcoin symbol ₿))
